@@ -6,12 +6,15 @@
   "scripts": {
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
-    "preview": "vite preview --host 0.0.0.0"
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node --test"
   },
   "dependencies": {
     "react": "19.0.0",
     "react-dom": "19.0.0",
-    "lucide-react": "0.468.0"
+    "lucide-react": "0.468.0",
+    "fflate": "0.8.2",
+    "papaparse": "5.5.3"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "4.4.1",
