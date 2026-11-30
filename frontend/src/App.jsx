@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { importOriginalArchive } from './datasetReplay.js';
 import {
   Activity, AlertTriangle, CalendarClock, Camera, CheckCircle2, ChevronRight,
   ClipboardCheck, Clock3, Download, Eye, LayoutDashboard, LockKeyhole, LogOut,
@@ -37,6 +38,14 @@ export default function App() {
   const [credentials, setCredentials] = useState(null);
   const [login, setLogin] = useState({username:'', password:''});
   const [loginBusy, setLoginBusy] = useState(false);
+  const [testEnabled, setTestEnabled] = useState(false);
+  const [archive, setArchive] = useState(null);
+  const [importBusy, setImportBusy] = useState(false);
+  const [importStatus, setImportStatus] = useState('');
+  useEffect(() => {
+    fetch(API+'/api/testing/config').then(r=>r.ok?r.json():null)
+      .then(config=>setTestEnabled(config?.enabled===true)).catch(()=>setTestEnabled(false));
+  }, []);
   const [tab, setTab] = useState('overview');
   const [alert, setAlert] = useState('');
   const [loading, setLoading] = useState(false);
@@ -53,7 +62,6 @@ export default function App() {
   const [newIdentity, setNewIdentity] = useState({externalCode:'',displayName:'',memberType:'STUDENT'});
   const [newCamera, setNewCamera] = useState({alias:'',label:'',sourceType:'BROWSER'});
   const [newCheckin, setNewCheckin] = useState({identityId:'',method:'MANUAL',evidenceRef:''});
-  const [manualCount, setManualCount] = useState(20);
   const [reviewNotes, setReviewNotes] = useState({});
   const [liveState, setLiveState] = useState('idle');
   const [liveResult, setLiveResult] = useState(null);
@@ -84,13 +92,13 @@ export default function App() {
     return response.json();
   }
 
-  async function signIn(event) {
-    event.preventDefault();
+  async function signIn(event, account=login) {
+    event?.preventDefault();
     setLoginBusy(true);
     setAlert('');
     try {
       // Credentials live only in React memory; refreshing the page signs out.
-      const auth = {authorization:'Basic ' + btoa(login.username + ':' + login.password)};
+      const auth = {authorization:'Basic ' + btoa(account.username + ':' + account.password)};
       const result = await http('/api/me', {}, auth);
       setCredentials({...auth, username:result.username, roles:result.roles});
       setLogin({username:'',password:''});
@@ -139,6 +147,19 @@ export default function App() {
       setTab('sessions');
     }, 'Session created. Start it to collect observation evidence.');
   }
+  async function importDataset() {
+    if(!archive || importBusy) return;
+    setImportBusy(true); setAlert(''); setImportStatus('Opening original tracking archive…');
+    try {
+      const result=await importOriginalArchive(archive,http,setImportStatus);
+      setSelectedId(result.sessionId);
+      await refresh();
+      setSelectedId(result.sessionId);
+      setImportStatus('Complete · '+result.expected.toLocaleString()+' original frames · '+result.totalDetections.toLocaleString()+' detections');
+      setAlert('Original dataset replay imported. Select its five-window evidence or export CSV.');
+    } catch(e) { setImportStatus('Import stopped: '+errText(e)); }
+    finally { setImportBusy(false); }
+  }
   async function downloadReport() {
     try {
       if (!selectedId) return;
@@ -160,7 +181,7 @@ export default function App() {
     if (cameraTimer.current) clearInterval(cameraTimer.current);
     if (cameraStream.current) cameraStream.current.getTracks().forEach(t => t.stop());
   }, []);
-  useEffect(() => { stopBrowser(); setLiveResult(null); }, [selectedId]);
+  useEffect(() => { stopBrowser(); setLiveResult(null); }, [selectedId, tab]);
 
   async function capture() {
     if (captureBusy.current || !videoEl.current || !cameraStream.current) return;
@@ -194,7 +215,7 @@ export default function App() {
       }
       setLiveState('starting');
       await capture();
-      cameraTimer.current=setInterval(capture,4000);
+      if(cameraStream.current) cameraTimer.current=setInterval(capture,4000);
     } catch (e) { setAlert(errText(e)); stopBrowser(); }
   }
   function logout() { stopBrowser(); setCredentials(null); setTab('overview'); setSelectedId(''); setAlert(''); }
@@ -215,6 +236,14 @@ export default function App() {
         <label>Username<input required autoComplete="username" value={login.username} onChange={e=>setLogin({...login,username:e.target.value})} placeholder="admin"/></label>
         <label>Password<input required type="password" autoComplete="current-password" value={login.password} onChange={e=>setLogin({...login,password:e.target.value})} placeholder="Enter your password"/></label>
         <Button type="submit" disabled={loginBusy} icon={ShieldCheck}>{loginBusy?'Checking credentials…':'Access console'}</Button>
+        {testEnabled && <section className="test-logins" aria-label="Development test accounts">
+          <h3>Quick test access</h3>
+          <p>Private testing only. These accounts use the existing workspace, not a generated dataset.</p>
+          {[{username:'demo-admin',password:'PresenceIQ-Admin-Test!',label:'Test administrator',description:'Sessions, cameras, imports and reviews'},{username:'demo-reviewer',password:'PresenceIQ-Review-Test!',label:'Test reviewer',description:'Review evidence and inspect reports'}].map(account=><div className="test-login-row" key={account.username}>
+            <div><strong>{account.label}</strong><small>{account.description}</small><code>{account.username}</code><code>{account.password}</code></div>
+            <Button type="button" kind="outline" disabled={loginBusy} onClick={()=>signIn(null,account)}>Sign in</Button>
+          </div>)}
+        </section>}
         {alert && <div className="notice error">{alert}</div>}
         <small className="security-note">HTTP Basic is for local development. Do not expose this build publicly without TLS and production authentication.</small>
       </form>
@@ -230,7 +259,7 @@ export default function App() {
           <button key={id} className={tab===id?'nav-item active':'nav-item'} onClick={()=>setTab(id)}><Icon size={18}/>{title}{id==='reviews' && <span className="nav-count">{reviews.filter(r=>r.status==='PENDING').length}</span>}</button>
         )}</nav>
         <div className="sidebar-bottom"><div className="safe-note"><ShieldCheck size={19}/><div><strong>Human-led decisions</strong><small>Unverified tracks never become named attendance.</small></div></div>
-          <button className="nav-item" onClick={logout}><LogOut size={18}/>Sign out</button>
+          <button className="nav-item" onClick={logout} disabled={importBusy}><LogOut size={18}/>Sign out</button>
         </div>
       </aside>
 
@@ -265,6 +294,14 @@ export default function App() {
           </>}
 
           {tab==='sessions' && <>
+            {isAdmin&&<section className="panel padded dataset-panel">
+              <SectionHeader title="Original dataset replay" sub="AIRC-SMARTCLASS · V11.3 source video 001 · actual saved tracking results"/>
+              <p className="fine-print">Select your original PresenceIQ_V11_3_Full_Video_Tracking_Results.zip. The archive is validated in your browser, then real numeric observations are imported into a separate historical session. No raw images, synthetic counts or generated identities are uploaded.</p>
+              <label>Original tracking-results ZIP<input type="file" accept=".zip,application/zip" disabled={importBusy} onChange={e=>{setArchive(e.target.files?.[0]||null);setImportStatus('');}}/></label>
+              <div className="inline-form"><Button icon={Play} disabled={!archive||importBusy} onClick={importDataset}>{importBusy?'Importing original observations…':'Import original dataset'}</Button></div>
+              {importStatus&&<p role="status" className="dataset-status">{importStatus}</p>}
+              <p className="fine-print">Historical replay is not fresh inference or verified attendance. Select the same archive again to resume an interrupted import on this browser.</p>
+            </section>}
             <div className="layout-two sessions-layout">
               <section className="panel padded"><SectionHeader title="Session manager" sub="Create, start, close and examine observation sessions"/>
                 {isAdmin && <form className="form-stack" onSubmit={createSession}>
@@ -274,17 +311,16 @@ export default function App() {
                   <label>Camera source (optional)<select value={newSession.cameraAlias} onChange={e=>setNewSession({...newSession,cameraAlias:e.target.value})}><option value="">No assigned source</option>{cameras.map(c=><option key={c._id} value={c._id}>{c.label} · {c.sourceType}</option>)}</select></label>
                   <Button type="submit" icon={Plus}>Create session</Button>
                 </form>}
-                <div className="list-stack">{sessions.map(s=><button key={s._id} onClick={()=>setSelectedId(s._id)} className={selectedId===s._id?'list-select selected':'list-select'}><div><strong>{s.title}</strong><small>{s.environment} · {s.plannedMinutes} min</small></div><Chip tone={s.status==='ACTIVE'?'green':'neutral'}>{s.status}</Chip></button>)}</div>
+                <div className="list-stack">{sessions.map(s=><button key={s._id} onClick={()=>setSelectedId(s._id)} className={selectedId===s._id?'list-select selected':'list-select'}><div><strong>{s.title}</strong><small>{s.environment} · {s.plannedMinutes} min{s.sourceMode==='AIRC_V11_3_REPLAY'?' · Historical replay':''}</small></div><Chip tone={s.status==='ACTIVE'?'green':'neutral'}>{s.status}</Chip></button>)}</div>
                 {!sessions.length && <Empty title="No sessions" text="Create the first monitoring session above."/>}
               </section>
               <section className="panel padded"><SectionHeader title="Session evidence" sub={selected?selected.title:'Select a session'} action={selected&&<Button icon={Download} kind="subtle" onClick={downloadReport}>Export CSV</Button>}/>
                 {!selected?<Empty title="Select a session" text="Its five temporal observation windows will appear here."/>:<>
-                  <div className="session-banner"><div><small>SESSION STATUS</small><h3>{selected.status}</h3><span>Created {fmt(selected.createdAt)}</span></div><div className="session-buttons">
+                  <div className="session-banner"><div><small>{selected.sourceMode==='AIRC_V11_3_REPLAY'?'HISTORICAL DATASET REPLAY':'SESSION STATUS'}</small><h3>{selected.status}</h3><span>Created {fmt(selected.createdAt)}</span></div><div className="session-buttons">
                     {isAdmin&&selected.status==='DRAFT'&&<Button icon={Play} onClick={()=>act(()=>http(`/api/sessions/${selected._id}/start`,{method:'POST'}),'Session started')}>Start</Button>}
                     {isAdmin&&selected.status==='ACTIVE'&&<Button icon={Square} kind="outline" onClick={()=>{stopBrowser();act(()=>http(`/api/sessions/${selected._id}/close`,{method:'POST'}),'Session closed');}}>Close</Button>}
                   </div></div>
                   <div className="window-list"><h3>Five temporal windows</h3>{windows.map(w=><div className="window-line" key={w.window}><span className="window-label">W{w.window}</span><div className="window-body"><div className="window-meta"><strong>{w.samples} samples</strong><span>Average {w.meanObservedPeople} observed</span></div><div className="bar-track"><div className="bar-value" style={{width:`${Math.min(100,w.samples*6)}%`}}/></div></div><Chip tone={w.evidenceStatus==='OBSERVED'?'green':w.evidenceStatus==='NO_DATA'?'neutral':'amber'}>{w.evidenceStatus.replaceAll('_',' ')}</Chip></div>)}</div>
-                  {isAdmin&&selected.status==='ACTIVE'&&<div className="dev-test"><strong>Manual test observation</strong><p>Add a clearly labeled demo count without assigning identities.</p><div className="inline-form"><input type="number" min="0" max="1000" value={manualCount} onChange={e=>setManualCount(Number(e.target.value))}/><Button kind="outline" onClick={()=>act(()=>http(`/api/sessions/${selectedId}/observations`,{method:'POST',body:JSON.stringify({count:manualCount,trackedCount:0,meanConfidence:manualCount?0.8:0})}),'Demo observation added')}>Record demo</Button></div></div>}
                   <div className="fine-print">No-data or zero detected people must not be interpreted as verified absence.</div>
                 </>}
               </section>
@@ -332,10 +368,10 @@ export default function App() {
               <div className="list-stack">{cameras.map(c=><div key={c._id} className="registry-line"><span className="session-bullet"><Camera size={19}/></span><div><strong>{c.label}</strong><small>{c._id}</small></div><Chip>{c.sourceType}</Chip></div>)}</div>
             </section>
             <section className="panel padded"><SectionHeader title="Live observation" sub="Browser webcam or trusted edge RTSP source"/>
-              <div className="live-preview"><video ref={videoEl} autoPlay muted playsInline/><div className="video-placeholder">{liveState==='idle'&&<><Video size={32}/><strong>Camera is not active</strong><span>Explicit permission is required before any capture.</span></>}</div></div>
+              <div className={"live-preview "+(liveState!=='idle'?'camera-active':'')}><video ref={videoEl} autoPlay muted playsInline/><div className="video-placeholder">{liveState==='idle'&&<><Video size={32}/><strong>Camera is not active</strong><span>Explicit permission is required before any capture.</span></>}</div></div>
               <p className="fine-print">Select an ACTIVE session in Sessions. Browser captures are transmitted to your local vision service, without saving raw images.</p>
               <div className="inline-form">
-                {isAdmin&&<Button icon={Play} disabled={liveState!=='idle'||selected?.status!=='ACTIVE'} onClick={startBrowser}>Start browser camera</Button>}
+                {isAdmin&&<Button icon={Play} disabled={liveState!=='idle'||selected?.status!=='ACTIVE'||selected?.sourceMode==='AIRC_V11_3_REPLAY'} onClick={startBrowser}>Start browser camera</Button>}
                 {isAdmin&&<Button icon={Square} kind="outline" onClick={stopBrowser}>Stop</Button>}
               </div>
               {liveResult&&<div className="live-results"><strong>Last camera observation</strong><span>{liveResult.observation?.count} observed people · {liveResult.observation?.trackedCount} temporary tracks</span><small>No named attendance inferred.</small></div>}
