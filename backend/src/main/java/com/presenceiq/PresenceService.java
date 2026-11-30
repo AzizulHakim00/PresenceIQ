@@ -245,6 +245,8 @@ public class PresenceService {
         Document s=require("sessions",sid);
         if(!"ACTIVE".equals(s.getString("status")))
             throw new ResponseStatusException(HttpStatus.CONFLICT,"Session must be active.");
+        if ("AIRC_V11_3_REPLAY".equals(s.getString("sourceMode")))
+            throw new ResponseStatusException(HttpStatus.CONFLICT,"Historical dataset replay does not accept named attendance claims.");
         String method=choice(input.get("method"),"method","QR","NFC","MANUAL");
         String evidence=text(input.get("evidenceRef"),120,"evidenceRef");
         Document c=object(newId()).append("identityId",id).append("sessionId",sid)
