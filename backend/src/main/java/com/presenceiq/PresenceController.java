@@ -34,6 +34,8 @@ public class PresenceController {
     private final PresenceService svc;
     private final RestClient vision;
     private final String visionToken;
+    @Value("${app.testing.enabled:false}")
+    private boolean testingEnabled;
 
     public PresenceController(PresenceService svc,
             @Value("${app.vision.url}") String visionUrl,
@@ -53,6 +55,8 @@ public class PresenceController {
     public Map<String,String> health() {
         return Map.of("status","ok","service","presenceiq-api");
     }
+    @GetMapping("/testing/config")
+    public Map<String,Boolean> testingConfig() { return Map.of("enabled",testingEnabled); }
     @GetMapping("/me")
     public Map<String,Object> me(Authentication auth) {
         return Map.of("username",auth.getName(),
@@ -198,8 +202,11 @@ public class PresenceController {
     @PreAuthorize("hasRole('ADMIN')")
     public Map<String,Object> detectFrame(@PathVariable String id,
             @RequestPart("file") MultipartFile image,Authentication auth) throws IOException {
-        if (!"ACTIVE".equals(svc.session(id).getString("status")))
+        Document session=svc.session(id);
+        if (!"ACTIVE".equals(session.getString("status")))
             throw new ResponseStatusException(HttpStatus.CONFLICT,"Start an active session first.");
+        if ("AIRC_V11_3_REPLAY".equals(session.getString("sourceMode")))
+            throw new ResponseStatusException(HttpStatus.CONFLICT,"Historical dataset sessions do not accept live camera frames.");
         requireVision();
         if (image.isEmpty() || image.getSize()>2_500_000)
             throw PresenceService.bad("JPEG must be between 1 byte and 2.5 MB.");
