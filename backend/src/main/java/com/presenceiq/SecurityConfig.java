@@ -1,6 +1,8 @@
 package com.presenceiq;
 
 import java.util.List;
+import java.util.ArrayList;
+import org.springframework.security.core.userdetails.UserDetails;
 import jakarta.servlet.DispatcherType;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
@@ -28,7 +30,8 @@ public class SecurityConfig {
             @Value("${app.security.reviewer-username}") String reviewerName,
             @Value("${app.security.reviewer-password}") String reviewerPass,
             @Value("${app.security.ingest-username}") String ingestName,
-            @Value("${app.security.ingest-password}") String ingestPass) {
+            @Value("${app.security.ingest-password}") String ingestPass,
+            @Value("${app.testing.enabled:false}") boolean testingEnabled) {
         for (String secret : List.of(adminPass, reviewerPass, ingestPass)) {
             if (secret.length() < 20 || secret.startsWith("REPLACE_")) {
                 throw new IllegalStateException("Set all PRESENCEIQ_*_PASSWORD values to distinct, strong secrets (20+ chars)");
@@ -37,11 +40,17 @@ public class SecurityConfig {
         if (adminName.equals(reviewerName) || adminName.equals(ingestName) || reviewerName.equals(ingestName)) {
             throw new IllegalStateException("All service usernames must differ.");
         }
-        return new InMemoryUserDetailsManager(
+        List<UserDetails> accounts = new ArrayList<>(List.of(
                 User.withUsername(adminName).password("{noop}" + adminPass).roles("ADMIN", "REVIEWER").build(),
                 User.withUsername(reviewerName).password("{noop}" + reviewerPass).roles("REVIEWER").build(),
-                User.withUsername(ingestName).password("{noop}" + ingestPass).roles("INGEST").build()
-        );
+                User.withUsername(ingestName).password("{noop}" + ingestPass).roles("INGEST").build()));
+        if (testingEnabled) {
+            if (accounts.stream().anyMatch(u -> List.of("demo-admin","demo-reviewer").contains(u.getUsername())))
+                throw new IllegalStateException("Reserved test account username collision");
+            accounts.add(User.withUsername("demo-admin").password("{noop}PresenceIQ-Admin-Test!").roles("ADMIN","REVIEWER").build());
+            accounts.add(User.withUsername("demo-reviewer").password("{noop}PresenceIQ-Review-Test!").roles("REVIEWER").build());
+        }
+        return new InMemoryUserDetailsManager(accounts);
     }
 
     @Bean
@@ -53,7 +62,7 @@ public class SecurityConfig {
                 .authorizeHttpRequests(a -> a
                         // Preserve controller error responses without exposing /error directly.
                         .dispatcherTypeMatchers(DispatcherType.ERROR).permitAll()
-                        .requestMatchers("/api/health", "/actuator/health").permitAll()
+                        .requestMatchers("/api/health", "/api/testing/config", "/actuator/health").permitAll()
                         .requestMatchers(HttpMethod.OPTIONS, "/**").permitAll()
                         .requestMatchers("/api/internal/**").hasAnyRole("INGEST", "ADMIN")
                         .requestMatchers("/api/**").hasAnyRole("ADMIN", "REVIEWER")
