@@ -19,6 +19,8 @@ management:
         include: health
 app:
   allowed-origin: ${APP_ALLOWED_ORIGIN:http://localhost:5173}
+  testing:
+    enabled: ${PRESENCEIQ_TEST_ACCOUNTS:false}
   security:
     admin-username: ${PRESENCEIQ_ADMIN_USERNAME:admin}
     admin-password: ${PRESENCEIQ_ADMIN_PASSWORD:}
