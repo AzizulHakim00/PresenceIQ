@@ -28,6 +28,7 @@ jobs:
         run: |
           cd frontend
           npm install --no-audit --no-fund
+          npm test
           npm run build
   vision:
     runs-on: ubuntu-latest
@@ -112,7 +113,9 @@ jobs:
       - name: Generate local throwaway test credentials
         run: python scripts/setup_dev.py
       - name: Validate Docker Compose configuration
-        run: docker compose config -q
+        run: |
+          docker compose config -q
+          docker compose -f compose.yaml -f compose.testing.yaml config -q
 
   docker-startup:
     runs-on: ubuntu-latest
