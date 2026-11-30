@@ -84,7 +84,11 @@ public class PresenceService {
         int planned = integer(input.getOrDefault("plannedMinutes", 30), 1, 1440, "plannedMinutes");
         String cameraAlias = Objects.toString(input.getOrDefault("cameraAlias", ""), "").trim();
         if (!cameraAlias.isBlank()) require("cameras", cameraAlias);
+        String sourceMode = choice(input.getOrDefault("sourceMode","LIVE"),"sourceMode","LIVE","AIRC_V11_3_REPLAY");
+        if ("AIRC_V11_3_REPLAY".equals(sourceMode) && (!cameraAlias.isBlank() || !"CLASSROOM".equals(environment)))
+            throw bad("Dataset replay requires a classroom session without a live camera.");
         Document s = object(newId()).append("title", title).append("environment", environment)
+                .append("sourceMode",sourceMode)
                 .append("cameraAlias", cameraAlias).append("plannedMinutes", planned)
                 .append("status", "DRAFT").append("createdBy", actor).append("createdAt", now());
         mongo.insert(s,"sessions");
@@ -115,6 +119,8 @@ public class PresenceService {
         if (!"ACTIVE".equals(s.getString("status"))) {
             throw new ResponseStatusException(HttpStatus.CONFLICT,"Session must be ACTIVE");
         }
+        if ("AIRC_V11_3_REPLAY".equals(s.getString("sourceMode")) && !"V11_3_REPLAY".equals(source))
+            throw new ResponseStatusException(HttpStatus.CONFLICT,"Historical replay cannot contain live or manual observations.");
         int people = integer(raw.get("count"),0,1000,"count");
         int tracked = integer(raw.getOrDefault("trackedCount",0),0,1000,"trackedCount");
         if (tracked>people) throw bad("trackedCount cannot exceed count");
