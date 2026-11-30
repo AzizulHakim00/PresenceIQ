@@ -1,0 +1,14 @@
+# Opt-in testing only. Never use with a public or anonymous tunnel.
+services:
+  api:
+    ports: !override
+      - "127.0.0.1:9096:8080"
+    environment:
+      APP_ALLOWED_ORIGIN: http://localhost:9095
+      PRESENCEIQ_TEST_ACCOUNTS: "true"
+  web:
+    ports: !override
+      - "127.0.0.1:9095:80"
+    build:
+      args:
+        VITE_API_URL: http://localhost:9096
