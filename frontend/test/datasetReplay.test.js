@@ -16,6 +16,8 @@ test('imports only core observations with matching actual detections',()=>{
   assert.equal(result.expected,2);
   assert.equal(result.totalDetections,1);
   assert.equal(result.records[0].meanConfidence,0.8);
+  assert.equal(result.durationSeconds,60);
+  assert.equal(result.records[1].elapsedSeconds,0.12);
   assert.equal(result.records[1].count,0);
   assert.equal(result.records[1].meanConfidence,0);
 });
