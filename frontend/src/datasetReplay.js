@@ -66,16 +66,16 @@ export function parseOriginalArchive(bytes) {
     seen.add(sf);
     const count=number(row.detections,'detections',0,1000,true);
     const tracked=number(row.tracked_detections,'tracked detections',0,count,true);
-    const timestamp=number(row.timestamp_sec,'frame timestamp',0,duration+0.01);
+    const timestamp=number(row.timestamp_sec,'frame timestamp',0,duration);
     const [sum,n]=counts.get(sf)||[0,0];
     if (n!==count) fail('Detection count mismatch at frame '+sf);
-    records.push({sf,count,trackedCount:tracked,meanConfidence:n?Number((sum/n).toFixed(6)):0,elapsedSeconds:Math.floor(timestamp),externalRef:'v11_3_video001_frame_'+String(sf).padStart(8,'0')});
+    records.push({sf,count,trackedCount:tracked,meanConfidence:n?sum/n:0,elapsedSeconds:timestamp,externalRef:'v11_3_video001_frame_'+String(sf).padStart(8,'0')});
   }
   if (records.length!==expected) fail('Expected '+expected+' unique core frames, found '+records.length);
   for(const sf of counts.keys()) if(!seen.has(sf)) fail('Detection without corresponding core frame '+sf);
   records.sort((a,b)=>a.sf-b.sf);
   for(let i=1;i<records.length;i++) if(records[i].elapsedSeconds<records[i-1].elapsedSeconds) fail('Frame timestamps out of order.');
-  return {records:records.map(({sf,...row})=>row),expected,plannedMinutes:Math.ceil(duration/60),totalDetections:records.reduce((n,r)=>n+r.count,0)};
+  return {records:records.map(({sf,...row})=>row),expected,durationSeconds:duration,plannedMinutes:Math.ceil(duration/60),totalDetections:records.reduce((n,r)=>n+r.count,0)};
 }
 export async function importOriginalArchive(file,http,onProgress) {
   if(file.size>MAX_BYTES) fail('ZIP exceeds 256 MB.');
@@ -83,7 +83,7 @@ export async function importOriginalArchive(file,http,onProgress) {
   const bytes=new Uint8Array(await file.arrayBuffer());
   const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),b=>b.toString(16).padStart(2,'0')).join('');
   const dataset=parseOriginalArchive(bytes);
-  const key='presenceiq-replay-v1:'+digest;
+  const key='presenceiq-replay-v2:'+digest;
   let state=JSON.parse(localStorage.getItem(key)||'null');
   let session=null;
   if(state?.sessionId) {
@@ -91,12 +91,12 @@ export async function importOriginalArchive(file,http,onProgress) {
     catch(e){ if(!String(e.message).includes('HTTP 404')) throw e; state=null; }
   }
   if (!session) {
-    session=await http('/api/sessions',{method:'POST',body:JSON.stringify({title:'AIRC-SMARTCLASS · V11.3 historical replay · '+digest.slice(0,8),environment:'CLASSROOM',plannedMinutes:dataset.plannedMinutes,sourceMode:'AIRC_V11_3_REPLAY'})});
+    session=await http('/api/sessions',{method:'POST',body:JSON.stringify({title:'AIRC-SMARTCLASS · V11.3 exact replay V2 · '+digest.slice(0,8),environment:'CLASSROOM',plannedMinutes:dataset.plannedMinutes,sourceDurationSeconds:dataset.durationSeconds,sourceMode:'AIRC_V11_3_REPLAY'})});
     state={sessionId:session._id,nextOffset:0};
     localStorage.setItem(key,JSON.stringify(state));
   }
   const sid=session._id;
-  if(session.sourceMode!=='AIRC_V11_3_REPLAY') fail('Saved checkpoint is not a dataset replay session.');
+  if(session.sourceMode!=='AIRC_V11_3_REPLAY'||session.windowSchema!=='EXACT_V2'||session.durationSeconds!==dataset.durationSeconds) fail('Saved checkpoint is not a dataset replay session.');
   if(session.status==='CLOSED'&&state.nextOffset===dataset.expected) return {...dataset,sessionId:sid,records:undefined};
   if(session.status==='CLOSED') fail('Incomplete replay session was closed. Do not mix replay data with another session.');
   if(session.status==='DRAFT') await http('/api/sessions/'+sid+'/start',{method:'POST'});
