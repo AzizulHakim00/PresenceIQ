@@ -87,7 +87,11 @@ public class PresenceService {
         String sourceMode = choice(input.getOrDefault("sourceMode","LIVE"),"sourceMode","LIVE","AIRC_V11_3_REPLAY");
         if ("AIRC_V11_3_REPLAY".equals(sourceMode) && (!cameraAlias.isBlank() || !"CLASSROOM".equals(environment)))
             throw bad("Dataset replay requires a classroom session without a live camera.");
+        double durationSeconds=planned*60.0;
+        boolean exactReplay="AIRC_V11_3_REPLAY".equals(sourceMode) && input.containsKey("sourceDurationSeconds");
+        if(exactReplay) durationSeconds=decimal(input.get("sourceDurationSeconds"),1,86400,"sourceDurationSeconds");
         Document s = object(newId()).append("title", title).append("environment", environment)
+                .append("durationSeconds",durationSeconds).append("windowSchema",exactReplay?"EXACT_V2":"LEGACY_MINUTES")
                 .append("sourceMode",sourceMode)
                 .append("cameraAlias", cameraAlias).append("plannedMinutes", planned)
                 .append("status", "DRAFT").append("createdBy", actor).append("createdAt", now());
@@ -127,14 +131,16 @@ public class PresenceService {
         double conf = decimal(raw.getOrDefault("meanConfidence",0.0),0.0,1.0,"meanConfidence");
         Instant start = Instant.parse(s.getString("startedAt"));
         long currentElapsed = Math.max(0,Duration.between(start,Instant.now()).toSeconds());
-        int elapsed = raw.containsKey("elapsedSeconds")
-            ? integer(raw.get("elapsedSeconds"),0,86400,"elapsedSeconds")
-            : (int)Math.min(currentElapsed,86400);
-        int window = windowFor(elapsed,asInt(s.get("plannedMinutes"),30));
+        double elapsed = raw.containsKey("elapsedSeconds")
+            ? decimal(raw.get("elapsedSeconds"),0,86400,"elapsedSeconds")
+            : Math.min(currentElapsed,86400);
+        double duration=asDouble(s.get("durationSeconds"),asInt(s.get("plannedMinutes"),30)*60.0);
+        if("EXACT_V2".equals(s.getString("windowSchema")) && elapsed>=duration) throw bad("Replay timestamp outside original duration");
+        int window = windowForSeconds(elapsed,duration);
         Query lastQ = Query.query(Criteria.where("sessionId").is(id))
                             .with(Sort.by(Sort.Direction.DESC,"elapsedSeconds")).limit(1);
         Document latest = mongo.findOne(lastQ,Document.class,"observations");
-        boolean gap = latest != null && elapsed - asInt(latest.get("elapsedSeconds"),elapsed) > 20;
+        boolean gap = latest != null && elapsed - asDouble(latest.get("elapsedSeconds"),elapsed) > 20;
         boolean needsReview = people==0 || (people>0 && conf<0.50) || gap;
         // Resumable historical imports use a stable external reference.
         // They are explicitly labeled REPLAY and never treated as live presence.
@@ -171,7 +177,10 @@ public class PresenceService {
         return obs;
     }
     public static int windowFor(int elapsedSeconds, int plannedMinutes) {
-        return Math.min(4, Math.max(0, (int)Math.floor(elapsedSeconds * 5.0 / (plannedMinutes*60.0))));
+        return windowForSeconds(elapsedSeconds,plannedMinutes*60.0);
+    }
+    public static int windowForSeconds(double elapsedSeconds,double durationSeconds) {
+        return Math.min(4,Math.max(0,(int)Math.floor(elapsedSeconds*5.0/durationSeconds)));
     }
     public List<Document> observations(String id) {
         require("sessions",id);
@@ -180,7 +189,7 @@ public class PresenceService {
     }
     public List<Document> windows(String id) {
         Document s=require("sessions",id);
-        int planned=asInt(s.get("plannedMinutes"),30);
+        double duration=asDouble(s.get("durationSeconds"),asInt(s.get("plannedMinutes"),30)*60.0);
         List<Document> obs=observations(id);
         List<Document> result=new ArrayList<>();
         for (int i=0;i<5;i++) {
@@ -192,10 +201,12 @@ public class PresenceService {
             long problems=part.stream().filter(o->Boolean.TRUE.equals(o.get("needsReview"))).count();
             String status=n==0?"NO_DATA":problems>0 || n<3?"REVIEW_REQUIRED":"OBSERVED";
             result.add(new Document("window",i+1)
-                .append("startSeconds",(int)Math.round(i*planned*60/5.0))
-                .append("endSeconds",(int)Math.round((i+1)*planned*60/5.0))
-                .append("samples",n).append("meanObservedPeople",Math.round(avgCount*100.0)/100.0)
-                .append("meanConfidence",Math.round(avgConf*100.0)/100.0)
+                .append("startSeconds",i*duration/5.0)
+                .append("endSeconds",(i+1)*duration/5.0)
+                .append("samples",n).append("meanObservedPeople",avgCount)
+                .append("meanConfidence",avgConf)
+                .append("totalDetections",part.stream().mapToLong(o->asInt(o.get("count"),0)).sum())
+                .append("trackedDetections",part.stream().mapToLong(o->asInt(o.get("trackedCount"),0)).sum())
                 .append("reviewSignals",problems).append("evidenceStatus",status));
         }
         return result;
@@ -303,9 +314,9 @@ public class PresenceService {
     }
     public String csvReport(String id) {
         Document s=require("sessions",id);
-        StringBuilder out=new StringBuilder("session_id,session_title,window,window_start_seconds,window_end_seconds,samples,average_people,average_confidence,evidence_status,review_signals\r\n");
+        StringBuilder out=new StringBuilder("session_id,session_title,window,window_start_seconds,window_end_seconds,samples,average_people,average_confidence,evidence_status,review_signals,total_detections,tracked_detections,window_schema\r\n");
         for(Document w:windows(id)){
-            Object[] cells={id,s.get("title"),w.get("window"),w.get("startSeconds"),w.get("endSeconds"),w.get("samples"),w.get("meanObservedPeople"),w.get("meanConfidence"),w.get("evidenceStatus"),w.get("reviewSignals")};
+            Object[] cells={id,s.get("title"),w.get("window"),w.get("startSeconds"),w.get("endSeconds"),w.get("samples"),w.get("meanObservedPeople"),w.get("meanConfidence"),w.get("evidenceStatus"),w.get("reviewSignals"),w.get("totalDetections"),w.get("trackedDetections"),s.getOrDefault("windowSchema","LEGACY_MINUTES")};
             out.append(Arrays.stream(cells).map(PresenceService::safeCell).collect(Collectors.joining(","))).append("\r\n");
         }
         return out.toString();
