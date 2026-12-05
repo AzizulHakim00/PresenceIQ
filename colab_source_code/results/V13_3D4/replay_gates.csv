@@ -1,0 +1,4 @@
+variant,passed,untracked_rows
+CPU_FP32,True,0
+GPU_FP32,True,0
+GPU_FP16,True,0

@@ -1,6 +1,6 @@
 # Research status
 
-Development-only results, not independent validation. Preserve adverse outcomes as well as favorable ones.
+Development evidence. See the [checked results, archive fingerprints, and next milestone](results/README.md).
 
 | Phase | Status | Key observation |
 |---|---|---|

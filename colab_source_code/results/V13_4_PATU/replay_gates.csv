@@ -1,0 +1,6 @@
+variant,passed
+CPU_FP32,True
+GPU_FP32,True
+GPU_FP16,True
+GPU_FP32_constant_schedule,True
+GPU_FP16_constant_schedule,True

@@ -1,0 +1,3 @@
+pair,matched,a_only,b_only,mean_iou,mean_abs_conf_delta,raw_count_difference_frames,operating_count_difference_frames,matched_threshold_crossings
+CPU_FP32__GPU_FP32,2863,0,0,0.9999984924154799,2.2769682148391452e-07,0,0,0
+GPU_FP32__GPU_FP16,2843,20,23,0.9860253421233673,0.0005751956664379575,33,4,3

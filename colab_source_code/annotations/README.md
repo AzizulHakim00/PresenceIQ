@@ -8,7 +8,7 @@ The exact source package has 103 verified manifest-listed files. It is not publi
 
 ## 001_W02
 
-The prepared package contains 100 frames and 2,601 unverified model suggestions; all 104 manifest-listed hashes passed. **Zero human-reviewed frames at archive creation.** Do not represent proposals as labels. Keep the private package on your computer; export W02 cumulative review JSON separately. W02 uses source frames 21642–21939 with stride 3.
+The prepared package contains 100 frames and 2,601 unverified model suggestions; all 104 manifest-listed hashes passed. **Zero human-reviewed frames at archive creation.** Do not represent proposals as labels. Keep the private package on your computer; export W02 cumulative review JSON separately. W02 uses source frames 21642–21939 with stride 3. Extract the ZIP, open index.html in Chrome or Edge, review all frames, and export a cumulative JSON every ten frames. Use one consistent reviewer code and preserve unknown visibility. [Review and validation milestones](../results/README.md#next-milestone).
 
 ## Attribution and permitted scope
 

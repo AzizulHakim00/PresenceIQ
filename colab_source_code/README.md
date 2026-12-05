@@ -36,6 +36,7 @@ V13.5A reuses portions of the D1 implementation; its inherited header is preserv
 - [Annotation records](annotations/README.md): W01 candidate JSON, W02 status, dataset credit and privacy boundaries.
 - [Annotation audit summary](annotations/audit_summary.json) and [window plan](annotations/window_plan.csv).
 - [Experiment archive fingerprints](experiment_archives.json): local artifacts required for reproduction; no result ZIPs or checkpoints are redistributed here.
+- [Verified evidence and next milestone](results/README.md).
 - [Research status and limitations](RESEARCH_STATUS.md).
 - Run `python colab_source_code/validate_archive.py` from the repository root to check hashes, syntax, notebook/source equality and W01 review structure. This is a static audit, not a fresh Colab execution.
 
