@@ -1,0 +1,15 @@
+*.zip
+*.avi
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.pt
+*.pth
+*.pkl
+*.db
+.env
+__pycache__/
+.ipynb_checkpoints/
+private/
+checkpoints/

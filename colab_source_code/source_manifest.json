@@ -1,0 +1,456 @@
+{
+  "schema": "presenceiq-source-archive-v1",
+  "scope": "Three user-supplied Colab notebooks; source cells preserved byte-for-byte, output-free notebook wrappers regenerated",
+  "original_notebooks": [
+    {
+      "id": "archive_audit_upload",
+      "filename": "PresenceIQ_AIRC_Manual_Archive_Audit_SingleCell (3).ipynb",
+      "code_cells": 34,
+      "sha256": "d89abe36ff12bc0ae4b1a721c306c40b5a64f7afec6b6f0d0339202d23d0c39f"
+    },
+    {
+      "id": "original_one_cell_upload",
+      "filename": "PresenceIQ_V13_One_Cell(1).ipynb",
+      "code_cells": 1,
+      "sha256": "e9277987575145f88ae581cbfc7eab7eef13de4f2053cdba06911dd427e8da70"
+    },
+    {
+      "id": "quiet_resume_upload",
+      "filename": "PresenceIQ_V13_One_Cell_Quiet_Resume(1).ipynb",
+      "code_cells": 19,
+      "sha256": "fa83dca5a32e6669dadbb40c34806e068e427b1a8dc240f2a576ffff1116448c"
+    }
+  ],
+  "duplicate": {
+    "origin": "archive_audit_upload",
+    "cell": 24,
+    "identical_to_cell": 23
+  },
+  "source_pairs": 53,
+  "sources": [
+    {
+      "python": "legacy/01_async_download_audit.py",
+      "python_git_blob_sha1": "a5ab6299484f023a4240591c9f6c401ba5204491",
+      "notebook": "legacy/01_async_download_audit.ipynb",
+      "notebook_git_blob_sha1": "72fea911587de4af9b7f77f5a2a6b14c29e44ec4",
+      "origin": "archive_audit_upload",
+      "original_cell": 1
+    },
+    {
+      "python": "legacy/02_v4_downloader.py",
+      "python_git_blob_sha1": "881fdaf4cf1e206fb83a992a9603f4735e48e5c1",
+      "notebook": "legacy/02_v4_downloader.ipynb",
+      "notebook_git_blob_sha1": "9914e833d89dcc768b03c73328bf77d9095b8081",
+      "origin": "archive_audit_upload",
+      "original_cell": 2
+    },
+    {
+      "python": "legacy/03_v5_downloader.py",
+      "python_git_blob_sha1": "3c223087df7e9249b8e43c81ab9eef762ada0da6",
+      "notebook": "legacy/03_v5_downloader.ipynb",
+      "notebook_git_blob_sha1": "b7365a0fe0ad7c564aa58c64ceed5dea41471362",
+      "origin": "archive_audit_upload",
+      "original_cell": 3
+    },
+    {
+      "python": "legacy/04_v6_downloader.py",
+      "python_git_blob_sha1": "569978e79767ca4715cd80f3f235a057fc2b8772",
+      "notebook": "legacy/04_v6_downloader.ipynb",
+      "notebook_git_blob_sha1": "5fe95aa6718da2d27d8d4b2b76b1ea58d89ce86d",
+      "origin": "archive_audit_upload",
+      "original_cell": 4
+    },
+    {
+      "python": "legacy/05_image_label_audit.py",
+      "python_git_blob_sha1": "b6c1a2f5d7d39b0ab35c8ac084e9be2e0562d087",
+      "notebook": "legacy/05_image_label_audit.ipynb",
+      "notebook_git_blob_sha1": "dcbc2ec76fbc23cdc2f44b2c8b7119addca84ffa",
+      "origin": "archive_audit_upload",
+      "original_cell": 5
+    },
+    {
+      "python": "legacy/06_v7_dataset_preparation.py",
+      "python_git_blob_sha1": "87f679b145a9ebb68402595a82b57c642fdc315e",
+      "notebook": "legacy/06_v7_dataset_preparation.ipynb",
+      "notebook_git_blob_sha1": "b60f4301c69be16e17b27354921e9ba59b36dd90",
+      "origin": "archive_audit_upload",
+      "original_cell": 6
+    },
+    {
+      "python": "legacy/07_label_inspection.py",
+      "python_git_blob_sha1": "dbfd76f9b93beca10ce48eea072b59338d27351f",
+      "notebook": "legacy/07_label_inspection.ipynb",
+      "notebook_git_blob_sha1": "a93d6439961193a6745e1cce96cf872107f2cc18",
+      "origin": "archive_audit_upload",
+      "original_cell": 7
+    },
+    {
+      "python": "legacy/08_v7_1_class_semantics.py",
+      "python_git_blob_sha1": "e65265335b6eee0fa8bdb464f4ecedf2f43fade8",
+      "notebook": "legacy/08_v7_1_class_semantics.ipynb",
+      "notebook_git_blob_sha1": "3aacab9cbff74b85b09b236a76e78f328baad484",
+      "origin": "archive_audit_upload",
+      "original_cell": 8
+    },
+    {
+      "python": "legacy/09_v7_1_visual_review_export.py",
+      "python_git_blob_sha1": "bdcd70d4d51cc280aa4799086452c0ff7446b84b",
+      "notebook": "legacy/09_v7_1_visual_review_export.ipynb",
+      "notebook_git_blob_sha1": "53aec34b78cd72a6593cac156c990d1c83c8d10d",
+      "origin": "archive_audit_upload",
+      "original_cell": 9
+    },
+    {
+      "python": "legacy/10_v8_yolo_baseline.py",
+      "python_git_blob_sha1": "569a5ad9e77ee5ad36a1d3ae76220b13a0e19d7f",
+      "notebook": "legacy/10_v8_yolo_baseline.ipynb",
+      "notebook_git_blob_sha1": "59957a2905b3196028b31d4d5b3661a178b6f352",
+      "origin": "archive_audit_upload",
+      "original_cell": 10
+    },
+    {
+      "python": "legacy/11_v8_1_v9_training.py",
+      "python_git_blob_sha1": "207f02b7b5721ea28a83b3935d8d17905c8dfc7c",
+      "notebook": "legacy/11_v8_1_v9_training.ipynb",
+      "notebook_git_blob_sha1": "8bb8a05b76e3dbcd95cd033e4145df3ae8ba7142",
+      "origin": "archive_audit_upload",
+      "original_cell": 11
+    },
+    {
+      "python": "legacy/12_v9_1_test.py",
+      "python_git_blob_sha1": "281edbc686a86837d48e32634ffc5f6ce61ff07f",
+      "notebook": "legacy/12_v9_1_test.ipynb",
+      "notebook_git_blob_sha1": "882bb17d73542b63d3b7eb20357d55aa84fdfff3",
+      "origin": "archive_audit_upload",
+      "original_cell": 12
+    },
+    {
+      "python": "legacy/13_v9_1_test_revision.py",
+      "python_git_blob_sha1": "7ef0a8c9e7051b8cfb70a6ee6a76a425e8701c63",
+      "notebook": "legacy/13_v9_1_test_revision.ipynb",
+      "notebook_git_blob_sha1": "72f915f7d60b215accd5ce97f0283cbac3462639",
+      "origin": "archive_audit_upload",
+      "original_cell": 13
+    },
+    {
+      "python": "legacy/14_inspect_training_results.py",
+      "python_git_blob_sha1": "ff6dd08ccb2a7947ae2bf06baa4345159d1c3e5b",
+      "notebook": "legacy/14_inspect_training_results.ipynb",
+      "notebook_git_blob_sha1": "572c2e4048ed525e467e19730741dc8097ee13ac",
+      "origin": "archive_audit_upload",
+      "original_cell": 14
+    },
+    {
+      "python": "legacy/15_v10_tracking_demo.py",
+      "python_git_blob_sha1": "3e988ef34ba438ce976050fc39bbfa943a65cc2c",
+      "notebook": "legacy/15_v10_tracking_demo.ipynb",
+      "notebook_git_blob_sha1": "cb09fb1a8e27712f72d877699c0455af3faa8e11",
+      "origin": "archive_audit_upload",
+      "original_cell": 15
+    },
+    {
+      "python": "legacy/16_v11_temporal_evidence.py",
+      "python_git_blob_sha1": "d65a072d00f1f2b7d18418f73fe2bb6969c0a29a",
+      "notebook": "legacy/16_v11_temporal_evidence.ipynb",
+      "notebook_git_blob_sha1": "dadc38e8e4e134eeac01f367dbf510f010f25ac3",
+      "origin": "archive_audit_upload",
+      "original_cell": 16
+    },
+    {
+      "python": "legacy/17_v11_csv_export.py",
+      "python_git_blob_sha1": "452a0313e3e0e0b117e81da54ab1702a60ef9402",
+      "notebook": "legacy/17_v11_csv_export.ipynb",
+      "notebook_git_blob_sha1": "711de2976060ffb94a457bf68c0c93d23b8b8ef2",
+      "origin": "archive_audit_upload",
+      "original_cell": 17
+    },
+    {
+      "python": "legacy/18_v11_1_tracking_audit.py",
+      "python_git_blob_sha1": "c7f384300b572acec12fc58e80d23f3cdce566b9",
+      "notebook": "legacy/18_v11_1_tracking_audit.ipynb",
+      "notebook_git_blob_sha1": "f5da997bd96601230a75c8ec02b2e77c41037b1f",
+      "origin": "archive_audit_upload",
+      "original_cell": 18
+    },
+    {
+      "python": "legacy/19_audit_export_helper.py",
+      "python_git_blob_sha1": "bc8b0c338ab094fafd645dfef827a883b143270f",
+      "notebook": "legacy/19_audit_export_helper.ipynb",
+      "notebook_git_blob_sha1": "cb271274e360dcb72d8d34e0115533bc88ab6ed8",
+      "origin": "archive_audit_upload",
+      "original_cell": 19
+    },
+    {
+      "python": "legacy/20_v11_2_visual_verification.py",
+      "python_git_blob_sha1": "98d872ab57d8ad26abba4e5fd23b5e95734e7539",
+      "notebook": "legacy/20_v11_2_visual_verification.ipynb",
+      "notebook_git_blob_sha1": "02e00e6ced536b23a515ee1c9aae6941a1b3aae0",
+      "origin": "archive_audit_upload",
+      "original_cell": 20
+    },
+    {
+      "python": "legacy/21_visual_review_helper.py",
+      "python_git_blob_sha1": "9d43d2c0f51a61cbb00d54a2bb945ad43837c050",
+      "notebook": "legacy/21_visual_review_helper.ipynb",
+      "notebook_git_blob_sha1": "0d5238ec418fbed577076e77cb5fb772eaf554d4",
+      "origin": "archive_audit_upload",
+      "original_cell": 21
+    },
+    {
+      "python": "legacy/22_v11_2_2_class_aware_audit.py",
+      "python_git_blob_sha1": "9ff98682b0c3d60e56a02f4e73b49f3f9d0159db",
+      "notebook": "legacy/22_v11_2_2_class_aware_audit.ipynb",
+      "notebook_git_blob_sha1": "9eba17da0991efec94361f3cf64442af19e6c6c1",
+      "origin": "archive_audit_upload",
+      "original_cell": 22
+    },
+    {
+      "python": "legacy/23_v11_2_3_crop_verification.py",
+      "python_git_blob_sha1": "01f4ca9348c0de8bc383ae0189657e33e5857137",
+      "notebook": "legacy/23_v11_2_3_crop_verification.ipynb",
+      "notebook_git_blob_sha1": "d6c66418757273df4feff2d2a220191a344330bc",
+      "origin": "archive_audit_upload",
+      "original_cell": 23
+    },
+    {
+      "python": "legacy/25_v11_2_4_context_verification.py",
+      "python_git_blob_sha1": "40821be586cb8a01037d61acc05732b3f8e4d5b7",
+      "notebook": "legacy/25_v11_2_4_context_verification.ipynb",
+      "notebook_git_blob_sha1": "c62eb2ad7639a36906e5dd48e26cb4aac0db1c5c",
+      "origin": "archive_audit_upload",
+      "original_cell": 25
+    },
+    {
+      "python": "legacy/26_context_export_helper.py",
+      "python_git_blob_sha1": "63dcd0853075d00ad2274c0f0cf0ad710a4308ce",
+      "notebook": "legacy/26_context_export_helper.ipynb",
+      "notebook_git_blob_sha1": "84923efdfe143077efe81e82fb8b485059c9446a",
+      "origin": "archive_audit_upload",
+      "original_cell": 26
+    },
+    {
+      "python": "legacy/27_v11_2_5_corrected_verification.py",
+      "python_git_blob_sha1": "622e2a2122cd77eb2faadc4f6a1226896ffe763b",
+      "notebook": "legacy/27_v11_2_5_corrected_verification.ipynb",
+      "notebook_git_blob_sha1": "5a15f5e76359eade6cc08f85d002be62cf75ea5e",
+      "origin": "archive_audit_upload",
+      "original_cell": 27
+    },
+    {
+      "python": "legacy/28_v11_3_full_video_tracking.py",
+      "python_git_blob_sha1": "ad67bf3220af8c65bb887a0b6d7015d4ddb2ad99",
+      "notebook": "legacy/28_v11_3_full_video_tracking.ipynb",
+      "notebook_git_blob_sha1": "72704147d66393eb916e9cbae97f296a5b946332",
+      "origin": "archive_audit_upload",
+      "original_cell": 28
+    },
+    {
+      "python": "legacy/29_full_video_export_helper.py",
+      "python_git_blob_sha1": "b5128f1f5e8521be3ecec138f4feadb8cf396623",
+      "notebook": "legacy/29_full_video_export_helper.ipynb",
+      "notebook_git_blob_sha1": "095b0f09b621c62551d16a5f2b34b51f5452cc1c",
+      "origin": "archive_audit_upload",
+      "original_cell": 29
+    },
+    {
+      "python": "legacy/30_v11_3_1_annotation_pack.py",
+      "python_git_blob_sha1": "88135bc24941a62b37442a343964c43f5c69c7a8",
+      "notebook": "legacy/30_v11_3_1_annotation_pack.ipynb",
+      "notebook_git_blob_sha1": "8b018c03c83d41bf8f6f24d6e342bf4e7942a83d",
+      "origin": "archive_audit_upload",
+      "original_cell": 30
+    },
+    {
+      "python": "legacy/31_v11_3_1_cvat_package.py",
+      "python_git_blob_sha1": "dcd8261e90e1880b72aa05e83b9ca259ebc980ff",
+      "notebook": "legacy/31_v11_3_1_cvat_package.ipynb",
+      "notebook_git_blob_sha1": "e4bff3b0f4b7e3cff485b2b032993b604c52278c",
+      "origin": "archive_audit_upload",
+      "original_cell": 31
+    },
+    {
+      "python": "legacy/32_v11_3_2_ground_truth_qa.py",
+      "python_git_blob_sha1": "868e194b731d6418ead9f02c91a6f6862e8267d9",
+      "notebook": "legacy/32_v11_3_2_ground_truth_qa.ipynb",
+      "notebook_git_blob_sha1": "3cce4b487f050c9ed318845c668f0bfc091bad41",
+      "origin": "archive_audit_upload",
+      "original_cell": 32
+    },
+    {
+      "python": "legacy/33_v11_4_tracking_evaluation.py",
+      "python_git_blob_sha1": "8edc8ddf25b33707c58b80525b1b7b2f557e5736",
+      "notebook": "legacy/33_v11_4_tracking_evaluation.ipynb",
+      "notebook_git_blob_sha1": "9499b35c804d0bad6e787f798392864a599236b5",
+      "origin": "archive_audit_upload",
+      "original_cell": 33
+    },
+    {
+      "python": "legacy/34_v11_4_1_annotation_error_audit.py",
+      "python_git_blob_sha1": "2c2b07f04e08fc8ab3051a44ad0c0167f86bc3af",
+      "notebook": "legacy/34_v11_4_1_annotation_error_audit.ipynb",
+      "notebook_git_blob_sha1": "619bd97d5ab430664bcb3fdaaadd0f65306855e0",
+      "origin": "archive_audit_upload",
+      "original_cell": 34
+    },
+    {
+      "python": "v13/V12_3_V13_Original.py",
+      "python_git_blob_sha1": "ad6a25869f54d14f8e7e7fd90fbca30ede427fa1",
+      "notebook": "v13/V12_3_V13_Original.ipynb",
+      "notebook_git_blob_sha1": "040fa0e5a02f0994dce2090c7c863dc2220f4c0d",
+      "origin": "original_one_cell_upload",
+      "original_cell": 1
+    },
+    {
+      "python": "v13/V12_3_V13_Quiet_Resume.py",
+      "python_git_blob_sha1": "6669f208936bb4b5860713e9da9af3bcaf0ac4e8",
+      "notebook": "v13/V12_3_V13_Quiet_Resume.ipynb",
+      "notebook_git_blob_sha1": "ba714675c45b4dc0f6475982580d85502c8136d1",
+      "origin": "quiet_resume_upload",
+      "original_cell": 1
+    },
+    {
+      "python": "v13/V13_1.py",
+      "python_git_blob_sha1": "c5cd98e8fa05b5f9baeb9293dce67bc2ef6f7222",
+      "notebook": "v13/V13_1.ipynb",
+      "notebook_git_blob_sha1": "efcfad0f3ccf85371bbd7a23467752b56ff4529b",
+      "origin": "quiet_resume_upload",
+      "original_cell": 2
+    },
+    {
+      "python": "v13/V13_1_FP16_Final.py",
+      "python_git_blob_sha1": "f9614901c47bdb9a3535361395d1fe563865d8e9",
+      "notebook": "v13/V13_1_FP16_Final.ipynb",
+      "notebook_git_blob_sha1": "8b0e6d67d9fd7e8b477188e35af4be15988409aa",
+      "origin": "quiet_resume_upload",
+      "original_cell": 3
+    },
+    {
+      "python": "v13/V13_2.py",
+      "python_git_blob_sha1": "496e29a58ec8ed0aba5d1d64d89d36a0f049b2b9",
+      "notebook": "v13/V13_2.ipynb",
+      "notebook_git_blob_sha1": "f99b61f5f238f0ce59948c6f00d5ca8c877e2c19",
+      "origin": "quiet_resume_upload",
+      "original_cell": 4
+    },
+    {
+      "python": "v13/V13_2C_R3.py",
+      "python_git_blob_sha1": "b1442b0dccee131dfdde71e118826865f2cacf10",
+      "notebook": "v13/V13_2C_R3.ipynb",
+      "notebook_git_blob_sha1": "84ca2a2e64a71d6d32beacaf952221de3b0e5fec",
+      "origin": "quiet_resume_upload",
+      "original_cell": 5
+    },
+    {
+      "python": "v13/V13_2D.py",
+      "python_git_blob_sha1": "4797e53fd8855457d0fdd6faf64354077dcc7612",
+      "notebook": "v13/V13_2D.ipynb",
+      "notebook_git_blob_sha1": "3f9d79daf8ef53630604a5b057d105316ed19ded",
+      "origin": "quiet_resume_upload",
+      "original_cell": 6
+    },
+    {
+      "python": "v13/V13_2E.py",
+      "python_git_blob_sha1": "3e842dffbd210ba7f4b3fee83cdb10a3385a302c",
+      "notebook": "v13/V13_2E.ipynb",
+      "notebook_git_blob_sha1": "e7024ecf116d77417b8cf44ce7afb7a7b29763cd",
+      "origin": "quiet_resume_upload",
+      "original_cell": 7
+    },
+    {
+      "python": "v13/V13_3A.py",
+      "python_git_blob_sha1": "7c77b55f993ed4ab8a78b52cda180ac7f5e0d42c",
+      "notebook": "v13/V13_3A.ipynb",
+      "notebook_git_blob_sha1": "b52ec5fb70ed5e790fb9fbe980475682e3377ff0",
+      "origin": "quiet_resume_upload",
+      "original_cell": 8
+    },
+    {
+      "python": "v13/V13_3B.py",
+      "python_git_blob_sha1": "1969d3dbaf5faaf43fc6217acc7505a9c45f063e",
+      "notebook": "v13/V13_3B.ipynb",
+      "notebook_git_blob_sha1": "bb4efc3bf255d4a74486b4b35fcfafa795615914",
+      "origin": "quiet_resume_upload",
+      "original_cell": 9
+    },
+    {
+      "python": "v13/V13_3B_R2.py",
+      "python_git_blob_sha1": "acd7609339575bfac4048fd9a92de69761041a2c",
+      "notebook": "v13/V13_3B_R2.ipynb",
+      "notebook_git_blob_sha1": "3dbc1f5047e4ba8d3870204308e9a9058425ba1e",
+      "origin": "quiet_resume_upload",
+      "original_cell": 10
+    },
+    {
+      "python": "v13/V13_3C.py",
+      "python_git_blob_sha1": "b7670199e20e27bfe550bcba63a20908b0df4c21",
+      "notebook": "v13/V13_3C.ipynb",
+      "notebook_git_blob_sha1": "e9a835634aa71aa7266c899ea51d6be5ee0adf6e",
+      "origin": "quiet_resume_upload",
+      "original_cell": 11
+    },
+    {
+      "python": "v13/V13_3C2.py",
+      "python_git_blob_sha1": "bc24bad7821acd059a10ef872849323b10c5f158",
+      "notebook": "v13/V13_3C2.ipynb",
+      "notebook_git_blob_sha1": "88b055600544e9b90f816a5d900c565c458653c9",
+      "origin": "quiet_resume_upload",
+      "original_cell": 13
+    },
+    {
+      "python": "v13/V13_3C_TEST_RESUME.py",
+      "python_git_blob_sha1": "776bb48eaa03c907709ff93a7ede6532551cea36",
+      "notebook": "v13/V13_3C_TEST_RESUME.ipynb",
+      "notebook_git_blob_sha1": "febaac7832b42d679092a4156a966b6b4e147d37",
+      "origin": "quiet_resume_upload",
+      "original_cell": 12
+    },
+    {
+      "python": "v13/V13_3D1.py",
+      "python_git_blob_sha1": "6cbb33933dd5542737a372668802401894cc212b",
+      "notebook": "v13/V13_3D1.ipynb",
+      "notebook_git_blob_sha1": "1212f5115053d305c84a56be1f5eef5ec42a129e",
+      "origin": "quiet_resume_upload",
+      "original_cell": 14
+    },
+    {
+      "python": "v13/V13_3D2_R2.py",
+      "python_git_blob_sha1": "8d3176d2b494236b29c45fa8d29eba833172025f",
+      "notebook": "v13/V13_3D2_R2.ipynb",
+      "notebook_git_blob_sha1": "70dfd2492b08c9b3ae899d6e091270c0e2320eaf",
+      "origin": "quiet_resume_upload",
+      "original_cell": 15
+    },
+    {
+      "python": "v13/V13_3D3.py",
+      "python_git_blob_sha1": "bed5af0f98c5921ec26f9d3b21b68b1d9ab282cc",
+      "notebook": "v13/V13_3D3.ipynb",
+      "notebook_git_blob_sha1": "ed07d881693b402854bd40b41a67a2c48761e6a3",
+      "origin": "quiet_resume_upload",
+      "original_cell": 16
+    },
+    {
+      "python": "v13/V13_3D4.py",
+      "python_git_blob_sha1": "b1a82b62391dba8564ccab65d69f34922a77ada9",
+      "notebook": "v13/V13_3D4.ipynb",
+      "notebook_git_blob_sha1": "649d0002bc60021957b6781d1b1bd78bc43251c4",
+      "origin": "quiet_resume_upload",
+      "original_cell": 17
+    },
+    {
+      "python": "v13/V13_4_PATU.py",
+      "python_git_blob_sha1": "fb512507148b3939a2f68a4ee4e1599615f2eb05",
+      "notebook": "v13/V13_4_PATU.ipynb",
+      "notebook_git_blob_sha1": "30ceb97c6e13f903a632310678e6aef5d7c3036f",
+      "origin": "quiet_resume_upload",
+      "original_cell": 18
+    },
+    {
+      "python": "v13/V13_5A.py",
+      "python_git_blob_sha1": "3972d17cb2ef69b2d5614d0efe655e88d0ebaa13",
+      "notebook": "v13/V13_5A.ipynb",
+      "notebook_git_blob_sha1": "1da3bb173cb3240b78af9882684b89d293cb7ad9",
+      "origin": "quiet_resume_upload",
+      "original_cell": 19
+    }
+  ]
+}

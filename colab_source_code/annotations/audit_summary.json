@@ -1,0 +1,73 @@
+{
+  "schema": "presenceiq-annotation-audit-summary-v1",
+  "dataset": {
+    "name": "AIRC-SMARTCLASS Part 1",
+    "doi": "10.17632/5zp8d2wk7b.1",
+    "license": "CC BY 4.0",
+    "source": "https://data.mendeley.com/datasets/5zp8d2wk7b/1"
+  },
+  "windows": [
+    {
+      "window": "001_W01",
+      "partition": "development",
+      "package_id": "edaf2b96443715bcaa6ed4b9174beaa0141a96fb35444b8bc7f4b67e20832327",
+      "package_sha256": "024f8a0a4b4e56a498e4ce86265b9a75f3d62ba649dbf75d836d9a3346ae3357",
+      "manifest_hashes_verified": 103,
+      "source_frame_start": 10821,
+      "source_frame_end_exclusive": 11121,
+      "stride": 3,
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 100,
+      "original_suggestions": 2503,
+      "reviewed_frames": 100,
+      "candidate_boxes": 2322,
+      "anonymous_ids": 24,
+      "visibility": {
+        "1": 0,
+        "0.25": 1400,
+        "0.5": 704,
+        "0.75": 215,
+        "unknown": 3
+      },
+      "unknown_visibility": [
+        [
+          79,
+          49
+        ],
+        [
+          80,
+          49
+        ],
+        [
+          81,
+          49
+        ]
+      ],
+      "review_sha256": "52b34045dc9d1abbcf84ac70df56283a90ff3e989e9768fefa1464a317f2e232",
+      "review_git_blob_sha1": "6dffaec26e44930b0ffe323e8ca407a69d7a43a4",
+      "status": "human-reviewed model-assisted candidate; independent second review pending",
+      "historical_reviewer_codes": 42,
+      "reviewer_codes_do_not_establish_independent_reviewers": true
+    },
+    {
+      "window": "001_W02",
+      "partition": "development",
+      "package_id": "2e5432234bc1fcd3ea0d46dfc37e52416e3ae765a637325ad6d44669bd12ba7c",
+      "package_sha256": "a011aa0b7964f57387a0fc9130f96471baac725ce59a99828be9e1a45eb194f3",
+      "manifest_hashes_verified": 104,
+      "source_frame_start": 21642,
+      "source_frame_end_exclusive": 21942,
+      "stride": 3,
+      "fps": 25,
+      "width": 1920,
+      "height": 1080,
+      "frames": 100,
+      "original_suggestions": 2601,
+      "reviewed_frames": 0,
+      "status": "annotation-ready; no human review yet"
+    }
+  ],
+  "notes": "Raw frames, videos and consent documents excluded. Review checks establish structural consistency, not independent visual accuracy."
+}

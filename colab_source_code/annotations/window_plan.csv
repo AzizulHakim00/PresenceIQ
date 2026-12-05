@@ -1,0 +1,11 @@
+window,group,split,start_frame,end_frame_exclusive,fps,annotation_stride,status,anonymous_track_ids_required,research_partition,sampled_frames,review_status,preparation_priority
+006_W01,006,test,2856,3156,25.0,3,planned_unannotated,True,heldout,100,pending,locked_until_policy_freeze
+006_W02,006,test,5712,6012,25.0,3,planned_unannotated,True,heldout,100,pending,locked_until_policy_freeze
+012_W01,012,val,4998,5298,25.0,3,planned_unannotated,True,validation,100,pending,later
+012_W02,012,val,9997,10297,25.0,3,planned_unannotated,True,validation,100,pending,later
+001_W01,001,val,10821,11121,25.0,3,planned_unannotated,True,development,100,candidate_reviewed,existing
+001_W02,001,val,21642,21942,25.0,3,planned_unannotated,True,development,100,pending,next
+013_W01,013,test,8275,8575,25.0,3,planned_unannotated,True,heldout,100,pending,locked_until_policy_freeze
+013_W02,013,test,16550,16850,25.0,3,planned_unannotated,True,heldout,100,pending,locked_until_policy_freeze
+017_W01,017,test,3723,4023,25.0,3,planned_unannotated,True,heldout,100,pending,locked_until_policy_freeze
+017_W02,017,test,7447,7747,25.0,3,planned_unannotated,True,heldout,100,pending,locked_until_policy_freeze

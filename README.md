@@ -78,3 +78,7 @@ docker compose logs --tail=70 api web mongodb
 ```
 
 Do **not** share `.env`, `docker compose config` output, RTSP URLs or any secret-containing logs. Review and redact sensitive details first.
+
+## Colab research archive
+
+The [versioned Colab source code](colab_source_code/README.md) preserves the research notebooks separately from the application. See [research status](colab_source_code/RESEARCH_STATUS.md) and [candidate annotation provenance](colab_source_code/annotations/README.md). These experiments are development-only; raw classroom imagery is not distributed in this repository.
