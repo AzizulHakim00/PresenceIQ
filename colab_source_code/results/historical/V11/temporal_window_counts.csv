@@ -1,0 +1,4 @@
+window_index,start_sec,end_sec,sampled_frames,person_detections,unique_temporary_track_ids
+0,0,5,42,942,25
+1,5,10,42,897,25
+2,10,15,36,788,25

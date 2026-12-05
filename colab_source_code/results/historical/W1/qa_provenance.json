@@ -1,0 +1,72 @@
+{
+  "status": "PROVISIONAL_QA_NOT_CLEARED",
+  "approval": "PENDING",
+  "input_hash_matches": [
+    {
+      "member": "annotations.xml",
+      "copies": 2,
+      "sha256": "60338752b0269b201f21a03966258d00a183f8258182451b6d6c9ed2065ecdd3",
+      "match": true
+    },
+    {
+      "member": "frame_manifest.csv",
+      "sha256": "1a7c89586c88e5b0b0f9d5be055aa1011aee2e5a6ff055411c18f8b1362c2a33",
+      "match": true
+    },
+    {
+      "member": "v11_3_predictions_for_benchmark.csv",
+      "sha256": "059e574da24c2b62f447dd129d0f1cfd7b92cb20fe6b5aafcdf738330305a729",
+      "match": true
+    }
+  ],
+  "static_single_keyframe_track_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    18,
+    19,
+    20,
+    22
+  ],
+  "overlap_events": [
+    {
+      "frame": 11,
+      "iou": 0.50534
+    },
+    {
+      "frame": 12,
+      "iou": 0.55773
+    },
+    {
+      "frame": 13,
+      "iou": 0.55501
+    },
+    {
+      "frame": 14,
+      "iou": 0.53545
+    }
+  ],
+  "overlap_track_ids": [
+    16,
+    17
+  ],
+  "source_frames": [
+    3201,
+    3348
+  ],
+  "candidate_frames": 50,
+  "distinct_from_V13_W01": true,
+  "xml_published": false
+}

@@ -16,3 +16,7 @@ These tables summarize tracking on the 100-frame W01 candidate-development windo
 1. Extract the private W02 ZIP and open index.html locally in Chrome or Edge. Correct missing or extra boxes, track IDs and visibility for every frame. Keep unknown visibility as unknown. Export cumulative review JSON every ten frames and a final JSON at 100/100.
 2. Independently second-review both W01 and W02. Audit missing frames, invalid boxes, duplicate IDs within a frame, inconsistent track IDs and unknown visibility before upgrading the candidate labels.
 3. Use video 012 for validation. Freeze the B0/B1/B2/B5 controls, the PATU candidate and the evaluation endpoints before testing temporal groups 006, 013 and 017. Report FP/FN, HOTA, IDF1, count MAE and real inference latency. Treat windows within a video as correlated. Earlier image-level experiments used some held-out video sources, so document data overlap when reporting temporal generalization.
+
+## Historical research archive (V7.1–V11.4)
+
+[Historical evidence and archive audit](historical/README.md) covers 14 supplied ZIPs (13 unique). It reconciles the core/overlap tracklet counts and preserves the provisional status of the old 50-frame W1 evaluation. W1 is distinct from the V13 W01 window; the newer results above remain unchanged.
