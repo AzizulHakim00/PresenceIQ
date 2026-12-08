@@ -1,0 +1,23 @@
+{
+  "status": "AUTOMATED_ALIGNMENT_DRAFT_NOT_GROUND_TRUTH",
+  "window": "001_W02",
+  "package_id": "2e5432234bc1fcd3ea0d46dfc37e52416e3ae765a637325ad6d44669bd12ba7c",
+  "original_review_sha256": "b416fe7eecf52d120d87082caa0bcc0ce6ccd7ef956450523354ab5973f9ebec",
+  "original_package_sha256": "a011aa0b7964f57387a0fc9130f96471baac725ce59a99828be9e1a45eb194f3",
+  "aligned_draft_sha256": "91471ac7dab87b87190b51222a2569dfc58a92c535542c17479e8cef47bec2b4",
+  "original_reviewed_frames": 100,
+  "original_box_records": 2300,
+  "distinct_original_layouts": 1,
+  "aligned_frames": 100,
+  "aligned_proposal_records": 2254,
+  "changed_geometry_records": 2231,
+  "distinct_aligned_layouts": 100,
+  "unselected_proposal_records": 347,
+  "missing_anchor_records": 46,
+  "median_anchor_iou": 0.9551950216703495,
+  "human_verified_after_repair": 0,
+  "limitations": [
+    "No independent visual verification; unselected proposals may contain real people.",
+    "Do not use as ground truth."
+  ]
+}

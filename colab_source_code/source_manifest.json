@@ -1,6 +1,6 @@
 {
   "schema": "presenceiq-source-archive-v1",
-  "scope": "Three user-supplied Colab notebooks; source cells preserved byte-for-byte, output-free notebook wrappers regenerated",
+  "scope": "Three user-supplied Colab notebooks; source cells preserved byte-for-byte, output-free notebook wrappers regenerated; three later standalone V13.5 source/notebook pairs preserved exactly",
   "original_notebooks": [
     {
       "id": "archive_audit_upload",
@@ -26,7 +26,7 @@
     "cell": 24,
     "identical_to_cell": 23
   },
-  "source_pairs": 53,
+  "source_pairs": 56,
   "sources": [
     {
       "python": "legacy/01_async_download_audit.py",
@@ -451,6 +451,36 @@
       "notebook_git_blob_sha1": "1da3bb173cb3240b78af9882684b89d293cb7ad9",
       "origin": "quiet_resume_upload",
       "original_cell": 19
+    },
+    {
+      "python": "v13/V13_5B_Provenance_Audit.py",
+      "python_git_blob_sha1": "ac74d4f1be7917b73db07e8a0508e120431a5044",
+      "notebook": "v13/V13_5B_Provenance_Audit.ipynb",
+      "notebook_git_blob_sha1": "6dc8d8d00947e26da3afb0389214189f88971e22",
+      "origin": "standalone_delivery",
+      "original_cell": 1,
+      "original_python_filename": "PresenceIQ_V13_5B_Provenance_Audit.py",
+      "original_notebook_filename": "PresenceIQ_V13_5B_Provenance_Audit.ipynb"
+    },
+    {
+      "python": "v13/V13_5C1_Decision_Stability.py",
+      "python_git_blob_sha1": "858ef742d5675ac39e6b8eacf64dc5d3612ec8b1",
+      "notebook": "v13/V13_5C1_Decision_Stability.ipynb",
+      "notebook_git_blob_sha1": "0f6d7ae6a7c4a34345cf438e5a29bf82e897687d",
+      "origin": "standalone_delivery",
+      "original_cell": 1,
+      "original_python_filename": "PresenceIQ_V13_5C1_Decision_Stability.py",
+      "original_notebook_filename": "PresenceIQ_V13_5C1_Decision_Stability.ipynb"
+    },
+    {
+      "python": "v13/V13_5C2_Factorial_Decomposition.py",
+      "python_git_blob_sha1": "49736765e4dc85e013e4a3be3fdf817281fbd7b5",
+      "notebook": "v13/V13_5C2_Factorial_Decomposition.ipynb",
+      "notebook_git_blob_sha1": "6e02de748f3ecacfb27e05b17eed71827c1f6855",
+      "origin": "standalone_delivery",
+      "original_cell": 1,
+      "original_python_filename": "PresenceIQ_V13_5C2_Factorial_Decomposition.py",
+      "original_notebook_filename": "PresenceIQ_V13_5C2_Factorial_Decomposition.ipynb"
     }
   ]
 }

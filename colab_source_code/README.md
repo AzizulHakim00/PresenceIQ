@@ -1,6 +1,6 @@
 # PresenceIQ — Colab research source archive
 
-Versioned research code, separate from the Docker application in the repository root. This archive preserves the actual source of the three supplied Colab notebooks: 54 code cells, one exact duplicate, 53 distinct source/notebook pairs. The original notebooks contained historical execution outputs; those outputs are not published here. Each replacement notebook has one code cell, the original source text, no outputs and no execution count. The paired Python file is the same source. No algorithm was rewritten in this archive.
+Versioned research code, separate from the Docker application in the repository root. This archive preserves the actual source of the three supplied Colab notebooks: 54 code cells, one exact duplicate, 53 distinct historical source/notebook pairs. Three subsequent standalone V13.5B/C1/C2 pairs are preserved byte-for-byte, for 56 total pairs. The original notebooks contained historical execution outputs; those outputs are not published here. Each replacement notebook has one code cell, the original source text, no outputs and no execution count. The paired Python file is the same source. No algorithm was rewritten in this archive.
 
 ## Start here
 
@@ -16,9 +16,12 @@ Versioned research code, separate from the Docker application in the repository 
 | Tracking comparison | [V13.3D2 R2](v13/V13_3D2_R2.ipynb) | CPU/GPU comparison, candidate labels |
 | Mechanism experiments | [V13.3D3](v13/V13_3D3.ipynb), [V13.3D4](v13/V13_3D4.ipynb) | Counterfactual replay and conventional baselines |
 | PATU V1 | [V13.4 PATU](v13/V13_4_PATU.ipynb) | Prototype and stress tests; negative results retained |
-| **Current: annotation expansion** | [V13.5A](v13/V13_5A.ipynb) | Studio R2, prepare W02 and later windows |
+| Annotation expansion | [V13.5A](v13/V13_5A.ipynb) | W02 automatic repair remains provisional |
+| Training provenance | [V13.5B](v13/V13_5B_Provenance_Audit.ipynb) | Current dataset and historical records consistent |
+| Numerical decision stability | [V13.5C1](v13/V13_5C1_Decision_Stability.ipynb) | Completed; negative score-only result |
+| **Current: factorial decomposition** | [V13.5C2](v13/V13_5C2_Factorial_Decomposition.ipynb) | CPU replay of saved C1 outputs; not yet executed |
 
-[Open current V13.5A in Colab](https://colab.research.google.com/github/AzizulHakim00/PresenceIQ/blob/main/colab_source_code/v13/V13_5A.ipynb).
+[Open current V13.5C2 in Colab](https://colab.research.google.com/github/AzizulHakim00/PresenceIQ/blob/main/colab_source_code/v13/V13_5C2_Factorial_Decomposition.ipynb). CPU runtime; upload the exact `PresenceIQ_V13_5C1_COMPLETE.zip`.
 
 ## Running the notebooks
 
@@ -26,7 +29,7 @@ Versioned research code, separate from the Docker application in the repository 
 2. Acquire the original licensed dataset and required weights/checkpoints through their authorized channels. Older cells may depend on files produced by earlier stages. Some legacy helper cells intentionally perform a narrow operation and are not complete pipelines.
 3. Select CPU for offline replay and annotation preparation; GPU for the specified detector inference/training stages. Mount Drive when the code requires it. Do not run every historical revision sequentially: superseded cells are retained for provenance.
 4. Upload the exact required private experiment archive(s) and optional compatible checkpoint, and preserve the generated outputs locally or in authorized private storage.
-5. For W02, the existing annotation-ready package is sufficient. Extract it locally, open index.html, use reviewer R01 consistently, inspect each frame, and export cumulative JSON every ten frames. No rerun is required to start reviewing.
+5. W02 automatic alignment is available in private storage. It is not ground truth; independent visual verification remains required. Do not use whole-frame copying as verification.
 
 V13.5A reuses portions of the D1 implementation; its inherited header is preserved rather than silently corrected. It defaults to W02 preparation. Archive filenames in source are intentional and may require choosing the matching local file.
 
@@ -43,3 +46,5 @@ V13.5A reuses portions of the D1 implementation; its inherited header is preserv
 ## Scope and safety
 
 Research on anonymous window-local person trajectories and aggregate counts only. No named identity association or automated attendance decisions. Classroom images, video, consent documents, model weights and private checkpoints are not committed. Notebook execution can read/write configured local or Drive paths; review settings before running. Dataset license and code license are separate; the root project has not yet selected a software license.
+
+[Latest V13.5 results and pending C2 instructions](results/V13_5_README.md). The three new source pairs are listed in the updated source manifest.
