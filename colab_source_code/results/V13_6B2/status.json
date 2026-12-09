@@ -1,0 +1,9 @@
+{
+  "status": "PREPARATION_COMPLETE_REVIEW_PENDING",
+  "reported_tasks_prepared": 8,
+  "reported_frames_prepared": 800,
+  "reviewed_frames_submitted": 0,
+  "primary_jobs_planned": 208,
+  "accuracy_jobs_completed": 0,
+  "evidence": "user execution log; private tasks not independently inspected"
+}

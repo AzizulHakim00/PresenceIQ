@@ -1,0 +1,11 @@
+{
+  "archive_sha256": "bf43f260a4f00b6d598b6f2e0435d7402fcac2506d8d6c827e2be3ce7f0419f3",
+  "manifest_hashes": 569,
+  "nested_hashes": 2800,
+  "metrics_verified": 560,
+  "schedules_verified": 560,
+  "tracking_observations": 1260292,
+  "frame_evaluations": 56000,
+  "aggregate_tables_verified": 3,
+  "scope": "independent saved-output metrics and selection from saved features; no native rerun or GT"
+}

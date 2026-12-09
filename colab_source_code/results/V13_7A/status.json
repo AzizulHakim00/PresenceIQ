@@ -1,0 +1,11 @@
+{
+  "status": "PENDING_DATASET_TERMS",
+  "planned_sequences": 7,
+  "planned_frames": 700,
+  "planned_inference_outputs": 1400,
+  "planned_jobs": 182,
+  "planned_development_gates": 20,
+  "completed_new_jobs": 0,
+  "last_report": "permission checkpoint; no download or inference performed",
+  "scope": "sampled labeled training sequences, frozen detector; not official leaderboard"
+}

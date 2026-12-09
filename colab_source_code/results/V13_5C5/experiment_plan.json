@@ -1,0 +1,1318 @@
+[
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "FP16",
+    "budget": 0,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "FP32",
+    "budget": 100,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "PATU_V2",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "PATU_V2",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "PATU_V2",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "FP16",
+    "budget": 0,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "FP32",
+    "budget": 100,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "PATU_V2",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "PATU_V2",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "PATU_V2",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "FP16",
+    "budget": 0,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "FP32",
+    "budget": 100,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "PATU_V2",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "PATU_V2",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "PATU_V2",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "FP16",
+    "budget": 0,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "FP32",
+    "budget": 100,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "PATU_V2",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "PATU_V2",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "PATU_V2",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "INIT_BLOCK",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "FLEX_V2",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "FLEX_INIT_V2",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "V21",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "NO_C",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "NO_G",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "NO_M",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "G_ONLY",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "M_ONLY",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "INIT_PERIODIC",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "ABSTAIN",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "INIT_RANDOM",
+    "budget": 10,
+    "seed": 42
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "INIT_RANDOM",
+    "budget": 10,
+    "seed": 43
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "INIT_RANDOM",
+    "budget": 10,
+    "seed": 44
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "INIT_BLOCK",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "FLEX_V2",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "FLEX_INIT_V2",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "V21",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "NO_C",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "NO_G",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "NO_M",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "G_ONLY",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "M_ONLY",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "INIT_PERIODIC",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "ABSTAIN",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "INIT_RANDOM",
+    "budget": 20,
+    "seed": 42
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "INIT_RANDOM",
+    "budget": 20,
+    "seed": 43
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "INIT_RANDOM",
+    "budget": 20,
+    "seed": 44
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "INIT_BLOCK",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "FLEX_V2",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "FLEX_INIT_V2",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "V21",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "NO_C",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "NO_G",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "NO_M",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "G_ONLY",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "M_ONLY",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "INIT_PERIODIC",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "ABSTAIN",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "INIT_RANDOM",
+    "budget": 30,
+    "seed": 42
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "INIT_RANDOM",
+    "budget": 30,
+    "seed": 43
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B0",
+    "method": "INIT_RANDOM",
+    "budget": 30,
+    "seed": 44
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "INIT_BLOCK",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "FLEX_V2",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "FLEX_INIT_V2",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "V21",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "NO_C",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "NO_G",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "NO_M",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "G_ONLY",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "M_ONLY",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "INIT_PERIODIC",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "ABSTAIN",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "INIT_RANDOM",
+    "budget": 10,
+    "seed": 42
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "INIT_RANDOM",
+    "budget": 10,
+    "seed": 43
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "INIT_RANDOM",
+    "budget": 10,
+    "seed": 44
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "INIT_BLOCK",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "FLEX_V2",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "FLEX_INIT_V2",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "V21",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "NO_C",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "NO_G",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "NO_M",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "G_ONLY",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "M_ONLY",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "INIT_PERIODIC",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "ABSTAIN",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "INIT_RANDOM",
+    "budget": 20,
+    "seed": 42
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "INIT_RANDOM",
+    "budget": 20,
+    "seed": 43
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "INIT_RANDOM",
+    "budget": 20,
+    "seed": 44
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "INIT_BLOCK",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "FLEX_V2",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "FLEX_INIT_V2",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "V21",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "NO_C",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "NO_G",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "NO_M",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "G_ONLY",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "M_ONLY",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "INIT_PERIODIC",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "ABSTAIN",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "INIT_RANDOM",
+    "budget": 30,
+    "seed": 42
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "INIT_RANDOM",
+    "budget": 30,
+    "seed": 43
+  },
+  {
+    "window": "001_W01",
+    "baseline": "B1",
+    "method": "INIT_RANDOM",
+    "budget": 30,
+    "seed": 44
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "INIT_BLOCK",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "FLEX_V2",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "FLEX_INIT_V2",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "V21",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "NO_C",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "NO_G",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "NO_M",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "G_ONLY",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "M_ONLY",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "INIT_PERIODIC",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "ABSTAIN",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "INIT_RANDOM",
+    "budget": 10,
+    "seed": 42
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "INIT_RANDOM",
+    "budget": 10,
+    "seed": 43
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "INIT_RANDOM",
+    "budget": 10,
+    "seed": 44
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "INIT_BLOCK",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "FLEX_V2",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "FLEX_INIT_V2",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "V21",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "NO_C",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "NO_G",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "NO_M",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "G_ONLY",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "M_ONLY",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "INIT_PERIODIC",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "ABSTAIN",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "INIT_RANDOM",
+    "budget": 20,
+    "seed": 42
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "INIT_RANDOM",
+    "budget": 20,
+    "seed": 43
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "INIT_RANDOM",
+    "budget": 20,
+    "seed": 44
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "INIT_BLOCK",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "FLEX_V2",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "FLEX_INIT_V2",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "V21",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "NO_C",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "NO_G",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "NO_M",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "G_ONLY",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "M_ONLY",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "INIT_PERIODIC",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "ABSTAIN",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "INIT_RANDOM",
+    "budget": 30,
+    "seed": 42
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "INIT_RANDOM",
+    "budget": 30,
+    "seed": 43
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B0",
+    "method": "INIT_RANDOM",
+    "budget": 30,
+    "seed": 44
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "INIT_BLOCK",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "FLEX_V2",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "FLEX_INIT_V2",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "V21",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "NO_C",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "NO_G",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "NO_M",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "G_ONLY",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "M_ONLY",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "INIT_PERIODIC",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "ABSTAIN",
+    "budget": 10,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "INIT_RANDOM",
+    "budget": 10,
+    "seed": 42
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "INIT_RANDOM",
+    "budget": 10,
+    "seed": 43
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "INIT_RANDOM",
+    "budget": 10,
+    "seed": 44
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "INIT_BLOCK",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "FLEX_V2",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "FLEX_INIT_V2",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "V21",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "NO_C",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "NO_G",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "NO_M",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "G_ONLY",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "M_ONLY",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "INIT_PERIODIC",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "ABSTAIN",
+    "budget": 20,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "INIT_RANDOM",
+    "budget": 20,
+    "seed": 42
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "INIT_RANDOM",
+    "budget": 20,
+    "seed": 43
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "INIT_RANDOM",
+    "budget": 20,
+    "seed": 44
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "INIT_BLOCK",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "FLEX_V2",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "FLEX_INIT_V2",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "V21",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "NO_C",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "NO_G",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "NO_M",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "G_ONLY",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "M_ONLY",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "INIT_PERIODIC",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "ABSTAIN",
+    "budget": 30,
+    "seed": 0
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "INIT_RANDOM",
+    "budget": 30,
+    "seed": 42
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "INIT_RANDOM",
+    "budget": 30,
+    "seed": 43
+  },
+  {
+    "window": "001_W02",
+    "baseline": "B1",
+    "method": "INIT_RANDOM",
+    "budget": 30,
+    "seed": 44
+  }
+]

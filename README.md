@@ -82,3 +82,5 @@ Do **not** share `.env`, `docker compose config` output, RTSP URLs or any secret
 ## Colab research archive
 
 The [versioned Colab source code](colab_source_code/README.md) preserves the research notebooks separately from the application. See [research status](colab_source_code/RESEARCH_STATUS.md) and [candidate annotation provenance](colab_source_code/annotations/README.md). These experiments are development-only; raw classroom imagery is not distributed in this repository.
+
+Latest research: [V13.5C2–V13.7A results, frozen notebooks and next experiment](colab_source_code/results/V13_6_7_README.md). Cross-video numerical validation is complete; independent temporal accuracy and external MOT17 results remain pending.

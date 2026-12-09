@@ -14,9 +14,15 @@ Development evidence. See the [checked results, archive fingerprints, and next m
 | V13.5A | Provisional repair | W02 original 100/100 marked reviewed but one copied layout; automatic alignment 2,254 boxes, 0/100 independently verified after repair |
 | V13.5B | Completed | 4,081 current dataset records consistent; historical membership supported, not proven |
 | V13.5C1 | Completed, negative score-only result | 20 evaluations on W02; all 12 score-only interventions preserve FP16 geometry/trajectory partition; B1 best numerical agreement |
-| V13.5C2 | Current, source ready | 32 planned factorial CPU replays; 12 reconstruction gates; results pending |
-| PATU V2 / independent evaluation | Pending | Freeze policy and compare on additional video groups |
+| V13.5C2 | Completed | 32 factorial jobs; membership and geometry dominate W02 numerical instability |
+| V13.5C3 | Completed | 40 mechanism localization jobs; ordering alone unchanged |
+| V13.5C4 | Completed | 136 jobs; V2 trades unmatched reduction for ID disagreement |
+| V13.5C5 | Completed | 188 jobs; V2.1 not consistently better than conventional controls |
+| V13.6A | Completed | 560 frozen-policy replays, 800 paired frames, 4 additional groups; mixed results |
+| V13.6B1 | Completed, limited | 16 exact image matches, 378 reference boxes; no trajectory GT |
+| V13.6B2 | Preparation complete (reported) | 8 private tasks, human review pending |
+| V13.7A MOT17 | Current, not executed | Permission checkpoint; 182 planned comparisons, 700 frames |
 
 Numbers summarize the historical development evaluations; they are not new training or TrackEval runs during this repository organization. The model-assisted candidate annotations and repeated correlated frames limit the inference. No universal superiority of FP16 or PATU is established. Keep the three unknown visibility entries; do not coerce them into a class. Use group-separated development/validation/held-out temporal windows. W01/W02 are both video 001. Validation video 012; held-out temporal videos 006, 013, 017. Earlier image-level evaluation used these latter videos, so independent temporal evaluation is not fully unseen data. No named identity, face recognition or automatic attendance decisions.
 
-[Latest V13.5 update and run instructions](results/V13_5_README.md). W02 automatic alignment is not ground truth. FP32 is a reference comparator, not truth.
+[Latest V13.5–V13.7 update and run instructions](results/V13_6_7_README.md). W02 automatic alignment is not ground truth. FP32 is a reference comparator, not truth.

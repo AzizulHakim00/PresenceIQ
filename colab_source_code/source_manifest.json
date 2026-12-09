@@ -1,6 +1,6 @@
 {
   "schema": "presenceiq-source-archive-v1",
-  "scope": "Three user-supplied Colab notebooks; source cells preserved byte-for-byte, output-free notebook wrappers regenerated; three later standalone V13.5 source/notebook pairs preserved exactly",
+  "scope": "Three user-supplied Colab notebooks; source cells preserved byte-for-byte, output-free notebook wrappers regenerated; three later standalone V13.5 source/notebook pairs preserved exactly; four subsequent standalone V13.5C5–V13.7A pairs preserved exactly",
   "original_notebooks": [
     {
       "id": "archive_audit_upload",
@@ -26,7 +26,7 @@
     "cell": 24,
     "identical_to_cell": 23
   },
-  "source_pairs": 56,
+  "source_pairs": 60,
   "sources": [
     {
       "python": "legacy/01_async_download_audit.py",
@@ -481,6 +481,46 @@
       "original_cell": 1,
       "original_python_filename": "PresenceIQ_V13_5C2_Factorial_Decomposition.py",
       "original_notebook_filename": "PresenceIQ_V13_5C2_Factorial_Decomposition.ipynb"
+    },
+    {
+      "python": "v13/V13_5C5_PATU_V21.py",
+      "python_git_blob_sha1": "4161a478d90f3b756d85f91bf1b71575a900d97f",
+      "notebook": "v13/V13_5C5_PATU_V21.ipynb",
+      "notebook_git_blob_sha1": "3d5b32274f53d788d642e023f08ab06651665ef8",
+      "origin": "standalone_delivery",
+      "original_cell": 1,
+      "original_python_filename": "PresenceIQ_V13_5C5_PATU_V21.py",
+      "original_notebook_filename": "PresenceIQ_V13_5C5_PATU_V21.ipynb"
+    },
+    {
+      "python": "v13/V13_6A_Frozen_CrossVideo.py",
+      "python_git_blob_sha1": "0e55c54dc47b99675f7a071d69832e0ca690e8cc",
+      "notebook": "v13/V13_6A_Frozen_CrossVideo.ipynb",
+      "notebook_git_blob_sha1": "79921fdb7bf68b23620efadb2d3971e57170c56c",
+      "origin": "standalone_delivery",
+      "original_cell": 1,
+      "original_python_filename": "PresenceIQ_V13_6A_Frozen_CrossVideo.py",
+      "original_notebook_filename": "PresenceIQ_V13_6A_Frozen_CrossVideo.ipynb"
+    },
+    {
+      "python": "v13/V13_6B2_Blinded_GT.py",
+      "python_git_blob_sha1": "3714c826fdaa9c32a641122a59e6005ceb38b552",
+      "notebook": "v13/V13_6B2_Blinded_GT.ipynb",
+      "notebook_git_blob_sha1": "642ca0466a57898ced1bb06d993a640706fc1b60",
+      "origin": "standalone_delivery",
+      "original_cell": 1,
+      "original_python_filename": "PresenceIQ_V13_6B2_Blinded_GT.py",
+      "original_notebook_filename": "PresenceIQ_V13_6B2_Blinded_GT.ipynb"
+    },
+    {
+      "python": "v13/V13_7A_MOT17_Frozen.py",
+      "python_git_blob_sha1": "22b6d62f043ddd1058a6fcbc447093e3dcbf4897",
+      "notebook": "v13/V13_7A_MOT17_Frozen.ipynb",
+      "notebook_git_blob_sha1": "57f6dde58699cfd1b7a8c38626aece8d90cfecd4",
+      "origin": "standalone_delivery",
+      "original_cell": 1,
+      "original_python_filename": "PresenceIQ_V13_7A_MOT17_Frozen.py",
+      "original_notebook_filename": "PresenceIQ_V13_7A_MOT17_Frozen.ipynb"
     }
   ]
 }

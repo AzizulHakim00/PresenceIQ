@@ -1,4 +1,6 @@
-# V13.5 research update — through C1
+# V13.5 research update — through C1 (historical snapshot)
+
+**Historical snapshot:** C2–C5 and V13.6A are now completed. See [current evidence](V13_6_7_README.md). The status statements below describe the earlier checkpoint.
 
 ## Evidence and next experiment
 

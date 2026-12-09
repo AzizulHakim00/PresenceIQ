@@ -19,9 +19,13 @@ Versioned research code, separate from the Docker application in the repository 
 | Annotation expansion | [V13.5A](v13/V13_5A.ipynb) | W02 automatic repair remains provisional |
 | Training provenance | [V13.5B](v13/V13_5B_Provenance_Audit.ipynb) | Current dataset and historical records consistent |
 | Numerical decision stability | [V13.5C1](v13/V13_5C1_Decision_Stability.ipynb) | Completed; negative score-only result |
-| **Current: factorial decomposition** | [V13.5C2](v13/V13_5C2_Factorial_Decomposition.ipynb) | CPU replay of saved C1 outputs; not yet executed |
+| Factorial decomposition | [V13.5C2](v13/V13_5C2_Factorial_Decomposition.ipynb) | Completed; [C3–C4 evidence](results/V13_6_7_README.md) |
+| PATU V2.1 | [V13.5C5](v13/V13_5C5_PATU_V21.ipynb) | Completed, negative superiority result |
+| Cross-video | [V13.6A](v13/V13_6A_Frozen_CrossVideo.ipynb) | 560 completed numerical comparisons |
+| Ground-truth preparation | [V13.6B2](v13/V13_6B2_Blinded_GT.ipynb) | Prepared, human review pending; B1 limited image accuracy complete |
+| **Current: MOT17** | [V13.7A](v13/V13_7A_MOT17_Frozen.ipynb) | Source ready; permission checkpoint, no results |
 
-[Open current V13.5C2 in Colab](https://colab.research.google.com/github/AzizulHakim00/PresenceIQ/blob/main/colab_source_code/v13/V13_5C2_Factorial_Decomposition.ipynb). CPU runtime; upload the exact `PresenceIQ_V13_5C1_COMPLETE.zip`.
+[Open V13.7A in Colab](https://colab.research.google.com/github/AzizulHakim00/PresenceIQ/blob/main/colab_source_code/v13/V13_7A_MOT17_Frozen.ipynb). Review terms first. T4 COLLECT, CPU REPLAY. See [latest research update](results/V13_6_7_README.md).
 
 ## Running the notebooks
 
@@ -47,4 +51,4 @@ V13.5A reuses portions of the D1 implementation; its inherited header is preserv
 
 Research on anonymous window-local person trajectories and aggregate counts only. No named identity association or automated attendance decisions. Classroom images, video, consent documents, model weights and private checkpoints are not committed. Notebook execution can read/write configured local or Drive paths; review settings before running. Dataset license and code license are separate; the root project has not yet selected a software license.
 
-[Latest V13.5 results and pending C2 instructions](results/V13_5_README.md). The three new source pairs are listed in the updated source manifest.
+[Latest V13.5–V13.7 results and next milestone](results/V13_6_7_README.md). The source manifest now records 60 pairs.

@@ -11,16 +11,14 @@ These tables summarize tracking on the 100-frame W01 candidate-development windo
 
 [Uploaded archive inventory](UPLOADED_ARCHIVES.csv) records the SHA-256 and integrity checks for all four ZIPs. All 1,667 manifest-listed files passed. [Evidence provenance](EVIDENCE_PROVENANCE.csv) maps the exported tables to original member hashes. Keep the W02 HTML package, classroom frames, frame-level tracks and binary artifacts in private storage.
 
-## Next milestone
+## Current milestone
 
-1. Run V13.5C2 with the exact C1 archive on CPU; see [latest V13.5 results and instructions](V13_5_README.md). Design PATU V2 only after evaluating the factorial results.
-2. Independently second-review both W01 and W02. Audit missing frames, invalid boxes, duplicate IDs within a frame, inconsistent track IDs and unknown visibility before upgrading the candidate labels.
-3. Use video 012 for validation. Freeze the B0/B1/B2/B5 controls, the PATU candidate and the evaluation endpoints before testing temporal groups 006, 013 and 017. Report FP/FN, HOTA, IDF1, count MAE and real inference latency. Treat windows within a video as correlated. Earlier image-level experiments used some held-out video sources, so document data overlap when reporting temporal generalization.
+[Latest V13.5C2–V13.7A evidence, limitations and run instructions](V13_6_7_README.md). C2–C5 and V13.6A are completed. B1 is limited to 16 exact labeled images; B2 human review remains pending. MOT17 V13.7A is the current planned external experiment.
 
 ## Historical research archive (V7.1–V11.4)
 
 [Historical evidence and archive audit](historical/README.md) covers 14 supplied ZIPs (13 unique). It reconciles the core/overlap tracklet counts and preserves the provisional status of the old 50-frame W1 evaluation. W1 is distinct from the V13 W01 window; the newer results above remain unchanged.
 
-## V13.5B–C2 update
+## V13.5–V13.7 update
 
-[New evidence and next milestone](V13_5_README.md): provenance audit passed, score-only correction had no effect on W02 trajectories, and the C2 factorial source is ready but not yet executed. [New archive inventory](V13_5_ARCHIVES.csv).
+[Earlier V13.5 evidence](V13_5_README.md) and [latest results](V13_6_7_README.md).

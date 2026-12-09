@@ -27,7 +27,7 @@ def main():
         require(len(cells) == 1 and cells[0]["cell_type"] == "code", item["notebook"])
         require(cells[0]["outputs"] == [] and cells[0]["execution_count"] is None, "Notebook outputs")
         require("".join(cells[0]["source"]).encode() == py, "Source mismatch")
-    require(len(manifest["sources"]) == manifest["source_pairs"] == 56, "Source count")
+    require(len(manifest["sources"]) == manifest["source_pairs"] == 60, "Source count")
     raw = (ROOT / "annotations/001_W01/PresenceIQ_001_W01_complete_candidate_1-100.json").read_bytes()
     summary = json.loads((ROOT / "annotations/audit_summary.json").read_text())["windows"][0]
     require(hashlib.sha256(raw).hexdigest() == summary["review_sha256"], "Review SHA-256")

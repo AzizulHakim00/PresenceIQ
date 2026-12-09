@@ -1,0 +1,7 @@
+{
+  "status": "COMPLETE",
+  "saved_tracking_jobs": 560,
+  "reported_reconstruction_gates_passed": 20,
+  "ground_truth_used": false,
+  "scope": "archived saved results; not fresh inference or tracker execution"
+}
