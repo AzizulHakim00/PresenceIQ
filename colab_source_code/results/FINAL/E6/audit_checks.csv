@@ -1,0 +1,38 @@
+check,records,status,scope
+Archive: PresenceIQ_V13_3C_TEST_COMPLETE (1).zip,113,PASS,"CRC, exact SHA-256 and all member hashes"
+Archive: PresenceIQ_FINAL_E1_COMPLETE.zip,25,PASS,"CRC, exact SHA-256 and all member hashes"
+Archive: PresenceIQ_FINAL_E2_AUDIT.zip,3,PASS,"CRC, exact SHA-256 and all member hashes"
+Archive: PresenceIQ_FINAL_E2R_AUDIT.zip,6,PASS,"CRC, exact SHA-256 and all member hashes"
+Archive: PresenceIQ_FINAL_E3A_COMPLETE.zip,6,PASS,"CRC, exact SHA-256 and all member hashes"
+Archive: PresenceIQ_FINAL_E3B_RAW_COMPLETE.zip,502,PASS,"CRC, exact SHA-256 and all member hashes"
+Archive: PresenceIQ_FINAL_E3B_REVIEW.zip,8,PASS,"CRC, exact SHA-256 and all member hashes"
+Archive: PresenceIQ_FINAL_E4_REVIEW.zip,8,PASS,"CRC, exact SHA-256 and all member hashes"
+Archive: PresenceIQ_FINAL_E5_COMPLETE.zip,10,PASS,"CRC, exact SHA-256 and all member hashes"
+Internal operating points,2,PASS,607 images per precision; counts and operating metrics recomputed; AP copied from archived evaluator
+E1 pinned Git input blobs,8,PASS,Git object hashes checked against frozen source pins
+E1 group means,36,PASS,Recomputed or cross-checked as specified
+E1 descriptive statistics,36,PASS,Recomputed or cross-checked as specified
+E1 paired contrasts,124,PASS,Recomputed or cross-checked as specified
+E1 leave-one-group-out,496,PASS,Recomputed or cross-checked as specified
+E1 factorial means,8,PASS,Recomputed or cross-checked as specified
+E1 factorial effects,112,PASS,Recomputed or cross-checked as specified
+E2R predecessor and population,6,PASS,Audit summary preserved; original dataset bytes not available
+SCUT count metrics,32,PASS,Recomputed or cross-checked as specified
+SCUT precision pairs,16,PASS,Recomputed or cross-checked as specified
+Indoor raw receipts,500,PASS,"Payload digests, geometry, audited rows and 10 planned windows; no image re-inference"
+Indoor reference counts,600,PASS,Recomputed or cross-checked as specified
+Indoor replay summary,260,PASS,"Plan, reported quotas, TP/FP/FN accounting, MOTA and bias; no individual predicted trajectories"
+Indoor window means,180,PASS,Recomputed or cross-checked as specified
+Indoor cohort means,36,PASS,Recomputed or cross-checked as specified
+E4 indoor_detection,16,PASS,Recomputed or cross-checked as specified
+E4 indoor_size,48,PASS,Recomputed or cross-checked as specified
+E4 spatial_hypotheses,64,PASS,Recomputed or cross-checked as specified
+E4 raw_temporal,40,PASS,Recomputed or cross-checked as specified
+E4 scut_failure,40,PASS,Recomputed or cross-checked as specified
+E4 tracker summary consistency,260,PASS,Full private receipt archive absent; temporal runs are reported not independently reconstructed
+E5 frame timing records,9600,PASS,"Per-job mean/quantiles/service FPS, components, call accounting; loop FPS and memory are recorded values"
+E5 matched blocks,72,PASS,Recomputed or cross-checked as specified
+E5 macro timing,6,PASS,Recomputed or cross-checked as specified
+E5 repeat hash consistency,32,PASS,"Reported hashes, not independent output reconstruction"
+Historical gate receipts,20,PASS,Reported native reconstruction pass
+Historical gate receipts,20,PASS,Reported native reconstruction pass

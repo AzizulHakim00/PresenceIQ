@@ -28,3 +28,8 @@ E5: [Measured macro metrics](E5_macro_metrics.csv). All 20 reported reconstructi
 ## Reproducibility and data boundaries
 
 [Archive fingerprints](archive_sha256.csv), [source fingerprints](source_sha256.csv), [E5 audit script](verify_e5.py). Original experiment runners and archives are retained privately; this public update contains aggregate results, fingerprints and an offline verification script, not source archives with embedded private frame plans, raw images, annotations, track IDs or model weights. Dataset terms must permit any local use or redistribution. No inference is rerun by the audit script. E6 and the private visual audit remain open; do not repeat completed experiments simply to obtain favorable metrics.
+
+
+## Completed E6 and publication extension
+
+The earlier pending E6 status is superseded by the [complete E6 results](E6/). The original user-run E6 archive SHA-256 is `cd521f9c867e51f9297789cf63a9c707c29fbe166e2d764c1dc9399ea19a2fc5`. The 37 audit checks, all 15 numerical tables, six figures and the claim register are retained. The [publication evidence](../../../manuscript/README.md) includes the 22 additional figures and curve tables. Pending E4 human visual review and independent temporal ground truth remain limitations.

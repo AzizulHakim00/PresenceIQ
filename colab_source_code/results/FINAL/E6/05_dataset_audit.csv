@@ -1,0 +1,7 @@
+dataset,available,selected,raw_test,unit,reference
+SCUT-A,2000,499,500,images,visible heads
+SCUT-B,2405,491,500,images,visible heads
+IndoorCrowd acs_ec,174,121,174,frames,"person boxes; clean pool, not final subset"
+IndoorCrowd acs_eg,215,206,215,frames,"person boxes; clean pool, not final subset"
+IndoorCrowd ie_central,536,475,536,frames,"person boxes; clean pool, not final subset"
+IndoorCrowd r_central,380,347,380,frames,"person boxes; clean pool, not final subset"

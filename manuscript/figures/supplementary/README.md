@@ -14,3 +14,12 @@ Provisional editorial grouping; final numbering depends on the journal. Original
 - F17_latency_distributions: [PNG](F17_latency_distributions.png) · [SVG](F17_latency_distributions.svg)
 - F20_recording_heterogeneity: [PNG](F20_recording_heterogeneity.png) · [SVG](F20_recording_heterogeneity.svg)
 - F21_calibration_floor_sensitivity: [PNG](F21_calibration_floor_sensitivity.png) · [SVG](F21_calibration_floor_sensitivity.svg)
+
+## Additional E6 supporting figures
+
+- F1_scut_mae: [PNG](../../../colab_source_code/results/FINAL/E6/F1_scut_mae.png) · [SVG](../../../colab_source_code/results/FINAL/E6/F1_scut_mae.svg)
+- F2_size_recall: [PNG](../../../colab_source_code/results/FINAL/E6/F2_size_recall.png) · [SVG](../../../colab_source_code/results/FINAL/E6/F2_size_recall.svg)
+- F3_primary_tracking: [PNG](../../../colab_source_code/results/FINAL/E6/F3_primary_tracking.png) · [SVG](../../../colab_source_code/results/FINAL/E6/F3_primary_tracking.svg)
+- F4_latency: [PNG](../../../colab_source_code/results/FINAL/E6/F4_latency.png) · [SVG](../../../colab_source_code/results/FINAL/E6/F4_latency.svg)
+- F5_memory: [PNG](../../../colab_source_code/results/FINAL/E6/F5_memory.png) · [SVG](../../../colab_source_code/results/FINAL/E6/F5_memory.svg)
+- F6_internal_disagreement: [PNG](../../../colab_source_code/results/FINAL/E6/F6_internal_disagreement.png) · [SVG](../../../colab_source_code/results/FINAL/E6/F6_internal_disagreement.svg)

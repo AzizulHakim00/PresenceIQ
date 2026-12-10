@@ -1,0 +1,11 @@
+claim,assessment,limitation
+Internal frozen detector operating accuracy,SUPPORTED,607-image internal split; historical training provenance not fully authenticated
+Numerical sensitivity to FP16,SUPPORTED,Paired FP32/FP16 reference disagreement; FP32 is not truth
+Geometry/membership mechanism,SUPPORTED_CONDITIONAL,Factorial interventions on development W02; not broad causality
+PATU superiority,NOT_ESTABLISHED,Conventional controls competitive; four independent groups only
+Robust external counting/tracking,NOT_SUPPORTED,SCUT head/body mismatch; restricted IndoorCrowd windows; poor observed scores
+Small-target failure association,SUPPORTED_DESCRIPTIVE,IoU matches depend on size; visual compatibility not established
+Root cause of zero overlap,UNRESOLVED,"Visual audit 0/28, human inspection not performed"
+FP16 memory savings,SUPPORTED_WORKLOAD_ONLY,"PyTorch allocator, one T4 session"
+Adaptive runtime acceleration,NOT_SUPPORTED,No average speedup versus FP32 in E5
+"Named attendance, real-time deployment, energy savings",NOT_EVALUATED,Outside final offline anonymous scope

@@ -1,0 +1,19 @@
+{
+  "stage": "FINAL-E6",
+  "status": "COMPLETE_WITH_DISCLOSED_LIMITATIONS",
+  "archive_count": 9,
+  "manifest_members": 681,
+  "audit_checks": 37,
+  "tables": 15,
+  "figures": 6,
+  "visual": {
+    "human_review": "NOT_PERFORMED",
+    "images_generated": 0,
+    "planned": 28,
+    "status": "PENDING_DATASET_UPLOAD"
+  },
+  "independent_AIRC_temporal_GT": "PENDING",
+  "full_private_replay_receipts": "NOT_IN_INPUTS",
+  "new_inference": 0,
+  "new_training": false
+}
