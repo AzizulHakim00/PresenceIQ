@@ -36,3 +36,5 @@ Numbers summarize the historical development evaluations; they are not new train
 ## FINAL-E6 and publication curves (2026-12-10)
 
 E6 reproduced (37 checks, 15 result tables); publication extension complete (22 figures, 11 CSV files including index/audit). See [manuscript evidence](../manuscript/README.md) and [final-stage source](final/README.md). E4 private visual review and independent temporal ground truth remain pending; no further GPU experiment planned.
+
+All nine final-stage source/notebook pairs (E1, E2, E2R, E3A, E3B, E4, E5, E6 and publication) are now indexed under [final/](final/README.md). E3A/E3B are privacy-safe public variants requiring the original authorized plan files; other pairs match the original final code. The main and supplementary figure folders are complete, with 28 figure groups including E6 supporting evidence.
