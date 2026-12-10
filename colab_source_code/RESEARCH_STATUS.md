@@ -31,3 +31,8 @@ Numbers summarize the historical development evaluations; they are not new train
 ## FINAL-E1–E5 update (2026-12-10)
 
 [Final evidence index, limitations, E5 metrics and verification](results/FINAL/README.md). E1–E3B complete; E4 numerical/tracker analysis complete, private visual review pending; E5 timing complete with no average speedup. E6 consolidation and manuscript next. Historical MOT17 permission checkpoint was not executed. This section supersedes the earlier 'current' phase label above.
+
+
+## FINAL-E6 and publication curves (2026-12-10)
+
+E6 reproduced (37 checks, 15 result tables); publication extension complete (22 figures, 11 CSV files including index/audit). See [manuscript evidence](../manuscript/README.md) and [final-stage source](final/README.md). E4 private visual review and independent temporal ground truth remain pending; no further GPU experiment planned.

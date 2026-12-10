@@ -1,0 +1,9 @@
+check,detail,status
+PresenceIQ_V13_3B_checkpoint (2).zip,54 members verified,PASS
+PresenceIQ_V13_3C_TEST_COMPLETE (1).zip,113 members verified,PASS
+PresenceIQ_FINAL_E3A_COMPLETE.zip,6 members verified,PASS
+PresenceIQ_FINAL_E3B_RAW_COMPLETE.zip,502 members verified,PASS
+PresenceIQ_FINAL_E5_COMPLETE.zip,10 members verified,PASS
+PresenceIQ_FINAL_E6_COMPLETE(1).zip,32 members verified,PASS
+AIRC AP reconstruction,AP50 and AP50-95 reproduce both original modes,PASS
+Image-error AUROC/AUPRC,16 original score/outcome/precision records reproduced,PASS

@@ -1,0 +1,23 @@
+figure,caption
+F01_detection_PR_AP,"AIRC 607-image test; original single-class AP protocol, not COCO evaluation."
+F02_threshold_sweep,"AIRC detection threshold sensitivity; dotted line marks frozen 0.25, no threshold selected from test."
+F03_FROC_external_PR,"FROC uses false positives/image, not FPR; IndoorCrowd curve uses confidence-ordered greedy matching and is truncated by cached confidence floor 0.10."
+F04_calibration_AIRC,AIRC test; retained proposals >=0.25; 15 equal-width bins; missed GT excluded from calibration denominator.
+F05_calibration_IndoorCrowd,IndoorCrowd restricted; retained proposals >=0.25; 15 equal-width bins; missed GT excluded from calibration denominator.
+F06_proposal_correctness_ROC,"ROC for distinguishing matched from unmatched emitted detections at confidence >=0.25, not background-vs-object ROC."
+F07_FP32_error_ROC,"FP32 AIRC image-level error discrimination; fixed scores, 607 test images; no fitting."
+F08_FP32_error_PR,"FP32 AIRC image-level error discrimination; fixed scores, 607 test images; no fitting."
+F09_FP16_error_ROC,"FP16 AIRC image-level error discrimination; fixed scores, 607 test images; no fitting."
+F10_FP16_error_PR,"FP16 AIRC image-level error discrimination; fixed scores, 607 test images; no fitting."
+F11_risk_coverage,Tie-preserving coverage: retain frames below a fixed uncertainty cutoff; empirical binary error rate.
+F12_selective_count_MAE,"Selective counting risk versus retained coverage, not a calibrated probability."
+F13_count_error_distribution,AIRC 607-image detection counts at confidence 0.25.
+F14_count_agreement,Paired precision difference and actual reference agreement. Agreement limits descriptive; correlated frames.
+F15_density_failure,"Strict SCUT subsets; head references vs body detector counts, not object detection AP."
+F16_uncertainty_relationship,"AIRC image-level score association and paired precision geometry, not epistemic uncertainty."
+F17_latency_distributions,"Repeated frame timing records, pooled descriptively; unequal numbers of random-seed jobs. Outliers omitted in boxplot only."
+F18_efficiency_tradeoff,"One T4 session, two windows of one recording; measured batch-1 costs. Matched blocks are not independent recordings."
+F19_factorial_mechanisms,"Original W02 development factorial means; FP32 reference, not ground truth."
+F20_recording_heterogeneity,AIRC 607 test images partitioned by source recording. No per-frame independence assumption.
+F21_calibration_floor_sensitivity,Conditional proposal calibration changes with confidence floor and sample mixture; no cross-dataset calibration ranking.
+F22_target_size_recall,"Restricted IndoorCrowd E4 size-bin recall; target-size association, not isolated causal effect."
