@@ -26,3 +26,8 @@ Development evidence. See the [checked results, archive fingerprints, and next m
 Numbers summarize the historical development evaluations; they are not new training or TrackEval runs during this repository organization. The model-assisted candidate annotations and repeated correlated frames limit the inference. No universal superiority of FP16 or PATU is established. Keep the three unknown visibility entries; do not coerce them into a class. Use group-separated development/validation/held-out temporal windows. W01/W02 are both video 001. Validation video 012; held-out temporal videos 006, 013, 017. Earlier image-level evaluation used these latter videos, so independent temporal evaluation is not fully unseen data. No named identity, face recognition or automatic attendance decisions.
 
 [Latest V13.5–V13.7 update and run instructions](results/V13_6_7_README.md). W02 automatic alignment is not ground truth. FP32 is a reference comparator, not truth.
+
+
+## FINAL-E1–E5 update (2026-12-10)
+
+[Final evidence index, limitations, E5 metrics and verification](results/FINAL/README.md). E1–E3B complete; E4 numerical/tracker analysis complete, private visual review pending; E5 timing complete with no average speedup. E6 consolidation and manuscript next. Historical MOT17 permission checkpoint was not executed. This section supersedes the earlier 'current' phase label above.
